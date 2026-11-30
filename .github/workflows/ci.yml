@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  nepal_address:
+    name: Core Package (Dart ${{ matrix.dart-sdk }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        dart-sdk: ['3.8.0', 'stable']
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: ${{ matrix.dart-sdk }}
+
+      - name: Check Formatting
+        if: matrix.dart-sdk == 'stable'
+        run: dart format --set-exit-if-changed nepal_address nepal_address_flutter tool
+
+      - name: Install Dependencies
+        working-directory: nepal_address
+        run: dart pub get
+
+      - name: Analyze Core Package
+        working-directory: nepal_address
+        run: dart analyze --fatal-infos
+
+      - name: Run Core Tests
+        working-directory: nepal_address
+        run: dart test
+
+  nepal_address_flutter:
+    name: Flutter Package (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - name: 'Flutter minimum (3.32.0)'
+            flutter-version: '3.32.0'
+            channel: 'stable'
+          - name: 'Flutter stable'
+            flutter-version: ''
+            channel: 'stable'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ matrix.channel }}
+          flutter-version: ${{ matrix.flutter-version }}
+          cache: true
+
+      - name: Install Core Dependencies
+        working-directory: nepal_address
+        run: dart pub get
+
+      - name: Install Flutter Dependencies
+        working-directory: nepal_address_flutter
+        run: flutter pub get
+
+      - name: Analyze Flutter Package
+        working-directory: nepal_address_flutter
+        run: flutter analyze --fatal-infos
+
+      - name: Run Flutter Tests
+        working-directory: nepal_address_flutter
+        run: flutter test
