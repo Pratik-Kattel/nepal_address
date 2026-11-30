@@ -1,0 +1,34 @@
+# Dart & Flutter build artifacts
+.dart_tool/
+nepal_address/build/
+nepal_address_flutter/build/
+nepal_address_flutter/example/build/
+.packages
+
+# Pub lock files for libraries and examples
+pubspec.lock
+nepal_address/pubspec.lock
+nepal_address_flutter/pubspec.lock
+nepal_address_flutter/example/pubspec.lock
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Code coverage & logs
+coverage/
+*.log
+*.env*
+.env
+
+# Windows build artifacts in Flutter example
+nepal_address_flutter/example/windows/flutter/ephemeral/
+
+# Large raw data files (map geometry, not used by the build; see SOURCES.md)
+data/raw/younginnovations/out/municipalities.high.geojson
+data/raw/younginnovations/out/municipalities.simplified.geojson
