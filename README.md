@@ -1,39 +1,68 @@
 # Nepal Address
 
-[![pub package](https://img.shields.io/pub/v/nepal_address.svg)](https://pub.dev/packages/nepal_address)
+[![pub package](https://img.shields.io/pub/v/nepal_address.svg?label=nepal_address)](https://pub.dev/packages/nepal_address)
+[![pub package](https://img.shields.io/pub/v/nepal_address_flutter.svg?label=nepal_address_flutter)](https://pub.dev/packages/nepal_address_flutter)
 [![CI](https://github.com/Pratik-Kattel/nepal_address/actions/workflows/ci.yml/badge.svg)](https://github.com/Pratik-Kattel/nepal_address/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](nepal_address/LICENSE)
 
 An offline-first, zero-dependency Dart and Flutter monorepo providing comprehensive administrative division data, bilingual search, structured address formatting, and cascading UI form controls for Nepal's provinces, districts, local levels, and wards.
 
-**Now available on pub.dev:** [pub.dev/packages/nepal_address](https://pub.dev/packages/nepal_address)
+**Now available on pub.dev:**
+- Dart core: [pub.dev/packages/nepal_address](https://pub.dev/packages/nepal_address)
+- Flutter widgets: [pub.dev/packages/nepal_address_flutter](https://pub.dev/packages/nepal_address_flutter)
 
-<p align="center">
-  <img src="docs/images/pub_dev_page.png" alt="nepal_address on pub.dev" width="700">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://pub.dev/packages/nepal_address">
+        <img src="docs/images/pub_dev_dart.png" alt="nepal_address on pub.dev" width="420">
+      </a>
+      <br>
+      <sub><b>nepal_address</b> (Dart)</sub>
+    </td>
+    <td align="center">
+      <a href="https://pub.dev/packages/nepal_address_flutter">
+        <img src="docs/images/pub_dev_flutter.png" alt="nepal_address_flutter on pub.dev" width="420">
+      </a>
+      <br>
+      <sub><b>nepal_address_flutter</b> (Flutter)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Installation
 
+**Dart / server / CLI** (data, queries and search only):
+
 ```bash
 dart pub add nepal_address
 ```
 
-or add it to your `pubspec.yaml`:
+**Flutter apps** (includes the pickers, dropdowns and form fields):
+
+```bash
+flutter pub add nepal_address_flutter
+```
+
+Or add them to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
   nepal_address: ^0.1.0
+  nepal_address_flutter: ^0.1.0
 ```
 
-Then import it:
+Then import what you need:
 
 ```dart
 import 'package:nepal_address/nepal_address.dart';
+import 'package:nepal_address_flutter/nepal_address_flutter.dart';
 ```
 
-See the [package README](nepal_address/README.md) for usage examples and the full API.
+See the package READMEs for usage examples and the full API:
+[`nepal_address`](nepal_address/README.md) • [`nepal_address_flutter`](nepal_address_flutter/README.md)
 
 ---
 
@@ -42,7 +71,7 @@ See the [package README](nepal_address/README.md) for usage examples and the ful
 | Package | Pub | Description | Links |
 | :--- | :---: | :--- | :--- |
 | [`nepal_address`](nepal_address/) | [![pub package](https://img.shields.io/pub/v/nepal_address.svg)](https://pub.dev/packages/nepal_address) | Pure Dart embedded database, relational queries, and bilingual search engine for Nepal's administrative divisions. | [pub.dev](https://pub.dev/packages/nepal_address) • [README](nepal_address/README.md) • [Changelog](nepal_address/CHANGELOG.md) |
-| [`nepal_address_flutter`](nepal_address_flutter/) | Coming soon | Cascading address pickers, standalone dropdowns, and Flutter FormField components with multilingual labels. | [README](nepal_address_flutter/README.md) • [Changelog](nepal_address_flutter/CHANGELOG.md) |
+| [`nepal_address_flutter`](nepal_address_flutter/) | [![pub package](https://img.shields.io/pub/v/nepal_address_flutter.svg)](https://pub.dev/packages/nepal_address_flutter) | Cascading address pickers, standalone dropdowns, and Flutter FormField components with multilingual labels. | [pub.dev](https://pub.dev/packages/nepal_address_flutter) • [README](nepal_address_flutter/README.md) • [Changelog](nepal_address_flutter/CHANGELOG.md) |
 
 ---
 
