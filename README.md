@@ -1,6 +1,39 @@
 # Nepal Address
 
+[![pub package](https://img.shields.io/pub/v/nepal_address.svg)](https://pub.dev/packages/nepal_address)
+[![CI](https://github.com/Pratik-Kattel/nepal_address/actions/workflows/ci.yml/badge.svg)](https://github.com/Pratik-Kattel/nepal_address/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](nepal_address/LICENSE)
+
 An offline-first, zero-dependency Dart and Flutter monorepo providing comprehensive administrative division data, bilingual search, structured address formatting, and cascading UI form controls for Nepal's provinces, districts, local levels, and wards.
+
+**Now available on pub.dev:** [pub.dev/packages/nepal_address](https://pub.dev/packages/nepal_address)
+
+<p align="center">
+  <img src="docs/images/pub_dev_page.png" alt="nepal_address on pub.dev" width="700">
+</p>
+
+---
+
+## Installation
+
+```bash
+dart pub add nepal_address
+```
+
+or add it to your `pubspec.yaml`:
+
+```yaml
+dependencies:
+  nepal_address: ^0.1.0
+```
+
+Then import it:
+
+```dart
+import 'package:nepal_address/nepal_address.dart';
+```
+
+See the [package README](nepal_address/README.md) for usage examples and the full API.
 
 ---
 
@@ -8,8 +41,8 @@ An offline-first, zero-dependency Dart and Flutter monorepo providing comprehens
 
 | Package | Pub | Description | Links |
 | :--- | :---: | :--- | :--- |
-| [`nepal_address`](nepal_address/) | [![pub package](https://img.shields.io/pub/v/nepal_address.svg)](https://pub.dev/packages/nepal_address) | Pure Dart embedded database, relational queries, and bilingual search engine for Nepal's administrative divisions. | [README](nepal_address/README.md) • [Changelog](nepal_address/CHANGELOG.md) |
-| [`nepal_address_flutter`](nepal_address_flutter/) | [![pub package](https://img.shields.io/pub/v/nepal_address_flutter.svg)](https://pub.dev/packages/nepal_address_flutter) | Cascading address pickers, standalone dropdowns, and Flutter FormField components with multilingual labels. | [README](nepal_address_flutter/README.md) • [Changelog](nepal_address_flutter/CHANGELOG.md) |
+| [`nepal_address`](nepal_address/) | [![pub package](https://img.shields.io/pub/v/nepal_address.svg)](https://pub.dev/packages/nepal_address) | Pure Dart embedded database, relational queries, and bilingual search engine for Nepal's administrative divisions. | [pub.dev](https://pub.dev/packages/nepal_address) • [README](nepal_address/README.md) • [Changelog](nepal_address/CHANGELOG.md) |
+| [`nepal_address_flutter`](nepal_address_flutter/) | Coming soon | Cascading address pickers, standalone dropdowns, and Flutter FormField components with multilingual labels. | [README](nepal_address_flutter/README.md) • [Changelog](nepal_address_flutter/CHANGELOG.md) |
 
 ---
 
@@ -35,10 +68,17 @@ nepal_address_workspace/
 │   ├── lib/                   # Pickers, dropdowns, and form fields
 │   ├── example/               # Multi-tab interactive demo app
 │   └── test/                  # Widget, form validation, and cascading tests
+├── docs/images/               # README screenshots
 ├── tool/                      # Data ingestion, reconciliation, and code generation scripts
 ├── THIRD_PARTY_NOTICES.md     # Upstream licenses and source attributions
 └── VERIFICATION.md            # Cross-source verification audit report
 ```
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome at [github.com/Pratik-Kattel/nepal_address](https://github.com/Pratik-Kattel/nepal_address/issues).
 
 ---
 
