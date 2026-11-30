@@ -60,14 +60,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: 'Flutter minimum (3.32.0)'
-            flutter-version: '3.32.0'
+          - name: 'Flutter minimum (3.35.0)'
+            flutter-version: '3.35.0'
             analyze-flags: '--fatal-infos'
           - name: 'Flutter stable'
             flutter-version: ''
             # TODO: upstream deprecation infos for package:flutter/material.dart
             # on Flutter 3.50+; revisit after material_ui investigation.
-            analyze-flags: '--fatal-warnings'
+            analyze-flags: '--no-fatal-infos'
     steps:
       - uses: actions/checkout@v4
       - name: Set up Flutter
