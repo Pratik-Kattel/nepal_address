@@ -8,7 +8,7 @@ Built on top of [nepal_address](https://pub.dev/packages/nepal_address).
 
 ## Features
 
-- **Cascading Selection**: Automatically filters downstream options (Province $\rightarrow$ District $\rightarrow$ Local Level $\rightarrow$ Ward) and resets child selections when parents change without losing widget state.
+- **Cascading Selection**: Automatically filters downstream options (Province -> District -> Local Level -> Ward) and resets child selections when parents change without losing widget state.
 - **Form Integration**: `NepalAddressFormField` integrates seamlessly into Flutter `Form` widgets with automatic validation, save/reset actions, and multilingual error messages.
 - **Standalone Dropdowns**: Individual `ProvinceDropdown`, `DistrictDropdown`, `LocalLevelDropdown`, and `WardDropdown` widgets for customized layouts.
 - **Bilingual & Multilingual**: Supports English (`english`), Nepali (`nepali`), and Bilingual (`bilingual` — `English / नेपाली`) label displays.

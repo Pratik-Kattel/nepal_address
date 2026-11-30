@@ -7,7 +7,7 @@ An offline, zero-dependency Dart package providing an embedded database and bili
 ## Features
 
 - **Zero Runtime Dependencies**: Pure Dart implementation that runs entirely offline in any Dart or Flutter environment.
-- **Relational Administrative Hierarchy**: Hierarchical relations from Province $\rightarrow$ District $\rightarrow$ Local Level $\rightarrow$ Ward.
+- **Relational Administrative Hierarchy**: Hierarchical relations from Province -> District -> Local Level -> Ward.
 - **Bilingual Models**: English and Nepali (Devanagari) names for every province, district, local level, and local level type.
 - **Bilingual Search Engine**: Search supporting English, Devanagari, and Romanized phonetic spellings, with alias matching and fuzzy tolerance.
 - **Structured Address Formatting**: `SelectedAddress` utility for composing, formatting, and serializing addresses in English, Nepali, or bilingual styles.
