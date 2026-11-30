@@ -2,7 +2,7 @@ name: nepal_address_flutter
 description: >-
   Flutter UI widgets and form fields for cascading Nepal province, district,
   local level, and ward selection with bilingual support.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Pratik-Kattel/nepal_address/tree/main/nepal_address_flutter
 issue_tracker: https://github.com/Pratik-Kattel/nepal_address/issues
 

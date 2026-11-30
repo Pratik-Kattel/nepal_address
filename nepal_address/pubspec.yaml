@@ -2,7 +2,7 @@ name: nepal_address
 description: >-
   Offline database and bilingual search for Nepal administrative divisions:
   provinces, districts, local levels, and wards.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Pratik-Kattel/nepal_address/tree/main/nepal_address
 issue_tracker: https://github.com/Pratik-Kattel/nepal_address/issues
 
