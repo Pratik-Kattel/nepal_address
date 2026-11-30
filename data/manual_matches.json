@@ -1,0 +1,149 @@
+[
+  {
+    "source": "younginnovations",
+    "sourceName": "Yangwarak",
+    "sourceDistrict": "Taplejung",
+    "sagautam5Id": 118,
+    "reason": "extended name"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Barah",
+    "sourceDistrict": "Sunsari",
+    "sagautam5Id": 103,
+    "reason": "Barahakshetra"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bhokraha",
+    "sourceDistrict": "Sunsari",
+    "sagautam5Id": 111,
+    "reason": "Bhokraha Narsingh"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Khalsa Chhintang Shahidbhumi",
+    "sourceDistrict": "Dhankuta",
+    "sagautam5Id": 15,
+    "reason": "Sahidbhumi"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Diprung",
+    "sourceDistrict": "Khotang",
+    "sagautam5Id": 45,
+    "reason": "Diprung Chuichumma"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Rupakot Majhuwagadhi",
+    "sourceDistrict": "Khotang",
+    "sagautam5Id": 42,
+    "reason": "Diktel Rupakot Majhuwagadhi"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Janakpur",
+    "sourceDistrict": "Dhanusha",
+    "sagautam5Id": 223,
+    "reason": "renamed Janakpurdham"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Likhu",
+    "sourceDistrict": "Ramechhap",
+    "sagautam5Id": 365,
+    "reason": "Likhu Tamakoshi"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Netrawati",
+    "sourceDistrict": "Dhading",
+    "sagautam5Id": 293,
+    "reason": "Netrawati Dabjong"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bhimsen",
+    "sourceDistrict": "Gorkha",
+    "sagautam5Id": 410,
+    "reason": "Bhimsen Thapa"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Pokhara Lekhnath",
+    "sourceDistrict": "Kaski",
+    "sagautam5Id": 414,
+    "reason": "Pokhara"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Ruru",
+    "sourceDistrict": "Gulmi",
+    "sagautam5Id": 519,
+    "reason": "Rurukshetra"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Tribeni Nalagad",
+    "sourceDistrict": "Jajarkot",
+    "sagautam5Id": 661,
+    "reason": "Nalgad"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Chhededaha",
+    "sourceDistrict": "Bajura",
+    "sagautam5Id": 691,
+    "reason": "Khaptad Chhededaha"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Swami Kartik",
+    "sourceDistrict": "Bajura",
+    "sagautam5Id": 692,
+    "reason": "Swami Kartik Khapar"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bogtan",
+    "sourceDistrict": "Doti",
+    "sagautam5Id": 713,
+    "reason": "Bogatan-Phudsil"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Kalika",
+    "sourceDistrict": "Kalikot",
+    "sagautam5Id": 631,
+    "reason": "Shubha Kalika"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Janakpur",
+    "sourceDistrict": "DHANUSA",
+    "sagautam5Id": 223,
+    "reason": "Nepali name exact"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Lisangkhu Pakhar",
+    "sourceDistrict": "SINDHUPALCHOK",
+    "sagautam5Id": 390,
+    "reason": "Lisankhu"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Panchpokhari Thangpal",
+    "sourceDistrict": "SINDHUPALCHOK",
+    "sagautam5Id": 388,
+    "reason": "Panchpokhari"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Kalika",
+    "sourceDistrict": "KALIKOT",
+    "sagautam5Id": 631,
+    "reason": "Nepali name matches"
+  }
+]

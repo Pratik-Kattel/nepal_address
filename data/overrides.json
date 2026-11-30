@@ -1,0 +1,18 @@
+{
+  "districts": [
+    {
+      "id": 8,
+      "nameEn": "Panchthar",
+      "aliases": ["Pachthar"]
+    }
+  ],
+  "provinces": [
+    { "id": 1, "aliases": ["Province No. 1", "Province 1"] },
+    { "id": 2, "aliases": ["Province No. 2", "Province 2"] },
+    { "id": 3, "aliases": ["Province No. 3", "Province 3"] },
+    { "id": 4, "aliases": ["Province No. 4", "Province 4"] },
+    { "id": 5, "aliases": ["Province No. 5", "Province 5"] },
+    { "id": 6, "aliases": ["Province No. 6", "Province 6"] },
+    { "id": 7, "aliases": ["Province No. 7", "Province 7"] }
+  ]
+}

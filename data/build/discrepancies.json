@@ -1,0 +1,4699 @@
+{
+  "sourceDefects": [
+    {
+      "source": "younginnovations",
+      "district": "Morang",
+      "description": "Swaps locallevel_name_nepali between Sundarharaicha (10515) and Sunwarshi (10516); Nepali-name join skipped for these rows.",
+      "affectedRows": [
+        {
+          "locallevel_fullcode": "10515",
+          "province": "1",
+          "district_code": "5",
+          "district": "Morang",
+          "locallevel_code": "15",
+          "locallevel_name": "Sundarharaicha",
+          "locallevel_name_nepali": "सुनवर्षि नगरपालिका",
+          "locallevel_type": "Nagarpalika",
+          "wards": "12"
+        },
+        {
+          "locallevel_fullcode": "10516",
+          "province": "1",
+          "district_code": "5",
+          "district": "Morang",
+          "locallevel_code": "16",
+          "locallevel_name": "Sunwarshi",
+          "locallevel_name_nepali": "सुन्दरहरैचा नगरपालिका",
+          "locallevel_type": "Nagarpalika",
+          "wards": "9"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "entity": "province",
+      "id": 1,
+      "field": "nameEn",
+      "sagautam5Value": "Koshi Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Province No. 1"
+    },
+    {
+      "entity": "province",
+      "id": 2,
+      "field": "nameEn",
+      "sagautam5Value": "Madhesh Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Province No. 2"
+    },
+    {
+      "entity": "province",
+      "id": 3,
+      "field": "nameEn",
+      "sagautam5Value": "Bagmati Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bagmati"
+    },
+    {
+      "entity": "province",
+      "id": 4,
+      "field": "nameEn",
+      "sagautam5Value": "Gandaki Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gandaki"
+    },
+    {
+      "entity": "province",
+      "id": 5,
+      "field": "nameEn",
+      "sagautam5Value": "Lumbini Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Lumbini"
+    },
+    {
+      "entity": "province",
+      "id": 6,
+      "field": "nameEn",
+      "sagautam5Value": "Karnali Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Karnali"
+    },
+    {
+      "entity": "province",
+      "id": 7,
+      "field": "nameEn",
+      "sagautam5Value": "Sudurpaschim Province",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sudurpashchim"
+    },
+    {
+      "entity": "district",
+      "id": 13,
+      "field": "nameEn",
+      "sagautam5Value": "Terhathum",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "TEHRATHUM"
+    },
+    {
+      "entity": "district",
+      "id": 20,
+      "field": "nameEn",
+      "sagautam5Value": "Dhanusha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "DHANUSA"
+    },
+    {
+      "entity": "district",
+      "id": 24,
+      "field": "nameEn",
+      "sagautam5Value": "Chitwan",
+      "otherSource": "younginnovations",
+      "otherValue": "Chitawan"
+    },
+    {
+      "entity": "district",
+      "id": 28,
+      "field": "nameEn",
+      "sagautam5Value": "Kavrepalanchok",
+      "otherSource": "younginnovations",
+      "otherValue": "Kabhrepalanchok"
+    },
+    {
+      "entity": "district",
+      "id": 28,
+      "field": "nameEn",
+      "sagautam5Value": "Kavrepalanchok",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "KAVREPALANCHOWK"
+    },
+    {
+      "entity": "district",
+      "id": 30,
+      "field": "nameEn",
+      "sagautam5Value": "Makwanpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Makawanpur"
+    },
+    {
+      "entity": "district",
+      "id": 32,
+      "field": "nameEn",
+      "sagautam5Value": "Ramechap",
+      "otherSource": "younginnovations",
+      "otherValue": "Ramechhap"
+    },
+    {
+      "entity": "district",
+      "id": 32,
+      "field": "nameEn",
+      "sagautam5Value": "Ramechap",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "RAMECHHAP"
+    },
+    {
+      "entity": "district",
+      "id": 43,
+      "field": "nameEn",
+      "sagautam5Value": "Nawalpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Nawalparasi_E"
+    },
+    {
+      "entity": "district",
+      "id": 44,
+      "field": "nameEn",
+      "sagautam5Value": "Parwat",
+      "otherSource": "younginnovations",
+      "otherValue": "Parbat"
+    },
+    {
+      "entity": "district",
+      "id": 44,
+      "field": "nameEn",
+      "sagautam5Value": "Parwat",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "PARBAT"
+    },
+    {
+      "entity": "district",
+      "id": 46,
+      "field": "nameEn",
+      "sagautam5Value": "Tanahun",
+      "otherSource": "younginnovations",
+      "otherValue": "Tanahu"
+    },
+    {
+      "entity": "district",
+      "id": 46,
+      "field": "nameEn",
+      "sagautam5Value": "Tanahun",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "TANAHU"
+    },
+    {
+      "entity": "district",
+      "id": 47,
+      "field": "nameEn",
+      "sagautam5Value": "Kapilvastu",
+      "otherSource": "younginnovations",
+      "otherValue": "Kapilbastu"
+    },
+    {
+      "entity": "district",
+      "id": 48,
+      "field": "nameEn",
+      "sagautam5Value": "Parasi",
+      "otherSource": "younginnovations",
+      "otherValue": "Nawalparasi_W"
+    },
+    {
+      "entity": "district",
+      "id": 56,
+      "field": "nameEn",
+      "sagautam5Value": "Eastern Rukum",
+      "otherSource": "younginnovations",
+      "otherValue": "Rukum_E"
+    },
+    {
+      "entity": "district",
+      "id": 59,
+      "field": "nameEn",
+      "sagautam5Value": "Western Rukum",
+      "otherSource": "younginnovations",
+      "otherValue": "Rukum_W"
+    },
+    {
+      "entity": "district",
+      "id": 74,
+      "field": "nameEn",
+      "sagautam5Value": "Acham",
+      "otherSource": "younginnovations",
+      "otherValue": "Achham"
+    },
+    {
+      "entity": "district",
+      "id": 74,
+      "field": "nameEn",
+      "sagautam5Value": "Acham",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ACHHAM"
+    },
+    {
+      "entity": "localLevel",
+      "id": 118,
+      "field": "nameEn",
+      "sagautam5Value": "Pathibhara Yangwarak",
+      "otherSource": "younginnovations",
+      "otherValue": "Yangwarak"
+    },
+    {
+      "entity": "localLevel",
+      "id": 103,
+      "field": "nameEn",
+      "sagautam5Value": "BarahaKshetra",
+      "otherSource": "younginnovations",
+      "otherValue": "Barah"
+    },
+    {
+      "entity": "localLevel",
+      "id": 111,
+      "field": "nameEn",
+      "sagautam5Value": "Bhokraha Narsingh",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhokraha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 15,
+      "field": "nameEn",
+      "sagautam5Value": "Sahidbhumi",
+      "otherSource": "younginnovations",
+      "otherValue": "Khalsa Chhintang Shahidbhumi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 45,
+      "field": "nameEn",
+      "sagautam5Value": "Diprung Chuichumma",
+      "otherSource": "younginnovations",
+      "otherValue": "Diprung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 42,
+      "field": "nameEn",
+      "sagautam5Value": "Diktel Rupakot Majhuwagadhi",
+      "otherSource": "younginnovations",
+      "otherValue": "Rupakot Majhuwagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 223,
+      "field": "nameEn",
+      "sagautam5Value": "Janakpurdham",
+      "otherSource": "younginnovations",
+      "otherValue": "Janakpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 365,
+      "field": "nameEn",
+      "sagautam5Value": "LikhuTamakoshi",
+      "otherSource": "younginnovations",
+      "otherValue": "Likhu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 293,
+      "field": "nameEn",
+      "sagautam5Value": "Netrawati Dabjong",
+      "otherSource": "younginnovations",
+      "otherValue": "Netrawati"
+    },
+    {
+      "entity": "localLevel",
+      "id": 410,
+      "field": "nameEn",
+      "sagautam5Value": "Bhimsen Thapa",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhimsen"
+    },
+    {
+      "entity": "localLevel",
+      "id": 414,
+      "field": "nameEn",
+      "sagautam5Value": "Pokhara",
+      "otherSource": "younginnovations",
+      "otherValue": "Pokhara Lekhnath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 519,
+      "field": "nameEn",
+      "sagautam5Value": "Rurukshetra",
+      "otherSource": "younginnovations",
+      "otherValue": "Ruru"
+    },
+    {
+      "entity": "localLevel",
+      "id": 661,
+      "field": "nameEn",
+      "sagautam5Value": "Nalgad",
+      "otherSource": "younginnovations",
+      "otherValue": "Tribeni Nalagad"
+    },
+    {
+      "entity": "localLevel",
+      "id": 631,
+      "field": "nameEn",
+      "sagautam5Value": "Shubha Kalika",
+      "otherSource": "younginnovations",
+      "otherValue": "Kalika"
+    },
+    {
+      "entity": "localLevel",
+      "id": 631,
+      "field": "wardCount",
+      "sagautam5Value": 8,
+      "otherSource": "younginnovations",
+      "otherValue": 9
+    },
+    {
+      "entity": "localLevel",
+      "id": 691,
+      "field": "nameEn",
+      "sagautam5Value": "Khaptad Chhededaha",
+      "otherSource": "younginnovations",
+      "otherValue": "Chhededaha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 692,
+      "field": "nameEn",
+      "sagautam5Value": "Swami Kartik Khapar",
+      "otherSource": "younginnovations",
+      "otherValue": "Swami Kartik"
+    },
+    {
+      "entity": "localLevel",
+      "id": 713,
+      "field": "nameEn",
+      "sagautam5Value": "Bogatan-Phudsil",
+      "otherSource": "younginnovations",
+      "otherValue": "Bogtan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 117,
+      "field": "nameEn",
+      "sagautam5Value": "Aathrai Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Aathrai Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 122,
+      "field": "nameEn",
+      "sagautam5Value": "Maiwa Khola",
+      "otherSource": "younginnovations",
+      "otherValue": "Maiwakhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 123,
+      "field": "nameEn",
+      "sagautam5Value": "Mikwa Khola",
+      "otherSource": "younginnovations",
+      "otherValue": "Mikwakhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 120,
+      "field": "nameEn",
+      "sagautam5Value": "Sidingwa",
+      "otherSource": "younginnovations",
+      "otherValue": "Sidingba"
+    },
+    {
+      "entity": "localLevel",
+      "id": 79,
+      "field": "nameEn",
+      "sagautam5Value": "Phalgunanda",
+      "otherSource": "younginnovations",
+      "otherValue": "Falgunanda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 81,
+      "field": "nameEn",
+      "sagautam5Value": "Phalelung",
+      "otherSource": "younginnovations",
+      "otherValue": "Falelung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 21,
+      "field": "nameEn",
+      "sagautam5Value": "Phakphokthum",
+      "otherSource": "younginnovations",
+      "otherValue": "Fakphokthum"
+    },
+    {
+      "entity": "localLevel",
+      "id": 18,
+      "field": "nameEn",
+      "sagautam5Value": "Ilam",
+      "otherSource": "younginnovations",
+      "otherValue": "Illam"
+    },
+    {
+      "entity": "localLevel",
+      "id": 36,
+      "field": "nameEn",
+      "sagautam5Value": "Buddha Shanti",
+      "otherSource": "younginnovations",
+      "otherValue": "Buddhashanti"
+    },
+    {
+      "entity": "localLevel",
+      "id": 33,
+      "field": "nameEn",
+      "sagautam5Value": "Gauradaha",
+      "otherSource": "younginnovations",
+      "otherValue": "Gauradhaha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 40,
+      "field": "nameEn",
+      "sagautam5Value": "Gaurigunj",
+      "otherSource": "younginnovations",
+      "otherValue": "Gauriganj"
+    },
+    {
+      "entity": "localLevel",
+      "id": 31,
+      "field": "nameEn",
+      "sagautam5Value": "Shivasatakshi",
+      "otherSource": "younginnovations",
+      "otherValue": "Shivasataxi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 62,
+      "field": "nameEn",
+      "sagautam5Value": "Budi Ganga",
+      "otherSource": "younginnovations",
+      "otherValue": "Budhiganga"
+    },
+    {
+      "entity": "localLevel",
+      "id": 62,
+      "field": "wardCount",
+      "sagautam5Value": 7,
+      "otherSource": "younginnovations",
+      "otherValue": 9
+    },
+    {
+      "entity": "localLevel",
+      "id": 54,
+      "field": "nameEn",
+      "sagautam5Value": "Pathari Shanischare",
+      "otherSource": "younginnovations",
+      "otherValue": "Patahrishanishchare"
+    },
+    {
+      "entity": "localLevel",
+      "id": 56,
+      "field": "nameEn",
+      "sagautam5Value": "Urlabari",
+      "otherSource": "younginnovations",
+      "otherValue": "Uralabari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 52,
+      "field": "nameEn",
+      "sagautam5Value": "Sundar Haraicha",
+      "otherSource": "younginnovations",
+      "otherValue": "Sundarharaicha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 58,
+      "field": "nameEn",
+      "sagautam5Value": "Sunawarshi",
+      "otherSource": "younginnovations",
+      "otherValue": "Sunwarshi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 112,
+      "field": "nameEn",
+      "sagautam5Value": "Dewangunj",
+      "otherSource": "younginnovations",
+      "otherValue": "Dewanganj"
+    },
+    {
+      "entity": "localLevel",
+      "id": 110,
+      "field": "nameEn",
+      "sagautam5Value": "Harinagar",
+      "otherSource": "younginnovations",
+      "otherValue": "Harinagara"
+    },
+    {
+      "entity": "localLevel",
+      "id": 129,
+      "field": "nameEn",
+      "sagautam5Value": "Menchayayem",
+      "otherSource": "younginnovations",
+      "otherValue": "Menchayam"
+    },
+    {
+      "entity": "localLevel",
+      "id": 94,
+      "field": "nameEn",
+      "sagautam5Value": "BhotKhola",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhotkhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 88,
+      "field": "nameEn",
+      "sagautam5Value": "Panchkhapan",
+      "otherSource": "younginnovations",
+      "otherValue": "Panchakhapan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 5,
+      "field": "nameEn",
+      "sagautam5Value": "Aamchok",
+      "otherSource": "younginnovations",
+      "otherValue": "Aamchowk"
+    },
+    {
+      "entity": "localLevel",
+      "id": 1,
+      "field": "nameEn",
+      "sagautam5Value": "Shadanand",
+      "otherSource": "younginnovations",
+      "otherValue": "Shadananda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 6,
+      "field": "nameEn",
+      "sagautam5Value": "Tyamke Maiyum",
+      "otherSource": "younginnovations",
+      "otherValue": "Tyamkemaiyung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 101,
+      "field": "nameEn",
+      "sagautam5Value": "Khumbu PasangLhamu",
+      "otherSource": "younginnovations",
+      "otherValue": "Khumbupasanglahmu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 102,
+      "field": "nameEn",
+      "sagautam5Value": "Likhu Pike",
+      "otherSource": "younginnovations",
+      "otherValue": "Likhupike"
+    },
+    {
+      "entity": "localLevel",
+      "id": 99,
+      "field": "nameEn",
+      "sagautam5Value": "Maha Kulung",
+      "otherSource": "younginnovations",
+      "otherValue": "Mahakulung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 97,
+      "field": "nameEn",
+      "sagautam5Value": "Necha Salyan",
+      "otherSource": "younginnovations",
+      "otherValue": "Nechasalyan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 97,
+      "field": "wardCount",
+      "sagautam5Value": 5,
+      "otherSource": "younginnovations",
+      "otherValue": 6
+    },
+    {
+      "entity": "localLevel",
+      "id": 95,
+      "field": "nameEn",
+      "sagautam5Value": "Solu Dudhkunda",
+      "otherSource": "younginnovations",
+      "otherValue": "Solududhakunda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 95,
+      "field": "wardCount",
+      "sagautam5Value": 11,
+      "otherSource": "younginnovations",
+      "otherValue": 10
+    },
+    {
+      "entity": "localLevel",
+      "id": 70,
+      "field": "nameEn",
+      "sagautam5Value": "Khiji Demba",
+      "otherSource": "younginnovations",
+      "otherValue": "Khijidemba"
+    },
+    {
+      "entity": "localLevel",
+      "id": 46,
+      "field": "nameEn",
+      "sagautam5Value": "Aiselukharka",
+      "otherSource": "younginnovations",
+      "otherValue": "Ainselukhark"
+    },
+    {
+      "entity": "localLevel",
+      "id": 49,
+      "field": "nameEn",
+      "sagautam5Value": "Barahpokhari",
+      "otherSource": "younginnovations",
+      "otherValue": "Barahapokhari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 48,
+      "field": "nameEn",
+      "sagautam5Value": "Kepilasgadhi",
+      "otherSource": "younginnovations",
+      "otherValue": "Kepilasagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 251,
+      "field": "nameEn",
+      "sagautam5Value": "Balan-Bihul",
+      "otherSource": "younginnovations",
+      "otherValue": "Balan Bihul"
+    },
+    {
+      "entity": "localLevel",
+      "id": 241,
+      "field": "nameEn",
+      "sagautam5Value": "Bodebarsain",
+      "otherSource": "younginnovations",
+      "otherValue": "Bode Barsain"
+    },
+    {
+      "entity": "localLevel",
+      "id": 247,
+      "field": "type",
+      "sagautam5Value": "municipality",
+      "otherSource": "younginnovations",
+      "otherValue": "ruralMunicipality"
+    },
+    {
+      "entity": "localLevel",
+      "id": 258,
+      "field": "nameEn",
+      "sagautam5Value": "Tirhut",
+      "otherSource": "younginnovations",
+      "otherValue": "Tirahut"
+    },
+    {
+      "entity": "localLevel",
+      "id": 250,
+      "field": "nameEn",
+      "sagautam5Value": "Agnisaira Krishnasavaran",
+      "otherSource": "younginnovations",
+      "otherValue": "Agnisair Krishna Savaran"
+    },
+    {
+      "entity": "localLevel",
+      "id": 214,
+      "field": "nameEn",
+      "sagautam5Value": "Bhagwanpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhagawanpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 218,
+      "field": "nameEn",
+      "sagautam5Value": "Lakshmipur Patari",
+      "otherSource": "younginnovations",
+      "otherValue": "Laxmipur Patari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 222,
+      "field": "nameEn",
+      "sagautam5Value": "Navarajpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Nawarajpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 220,
+      "field": "nameEn",
+      "sagautam5Value": "SakhuwanankarKatti",
+      "otherSource": "younginnovations",
+      "otherValue": "Sakhuwanankarkatti"
+    },
+    {
+      "entity": "localLevel",
+      "id": 236,
+      "field": "nameEn",
+      "sagautam5Value": "Bateshwar",
+      "otherSource": "younginnovations",
+      "otherValue": "Bateshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 224,
+      "field": "nameEn",
+      "sagautam5Value": "Chhireshwarnath",
+      "otherSource": "younginnovations",
+      "otherValue": "Chhireshwornath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 226,
+      "field": "nameEn",
+      "sagautam5Value": "Dhanushadham",
+      "otherSource": "younginnovations",
+      "otherValue": "Dhanusadham"
+    },
+    {
+      "entity": "localLevel",
+      "id": 238,
+      "field": "nameEn",
+      "sagautam5Value": "Lakshminya",
+      "otherSource": "younginnovations",
+      "otherValue": "Lakshminiya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 233,
+      "field": "nameEn",
+      "sagautam5Value": "MithilaBihari",
+      "otherSource": "younginnovations",
+      "otherValue": "Mithila Bihari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 237,
+      "field": "nameEn",
+      "sagautam5Value": "Mukhiyapatti Musharniya",
+      "otherSource": "younginnovations",
+      "otherValue": "Mukhiyapatti Musarmiya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 259,
+      "field": "nameEn",
+      "sagautam5Value": "Aaurahi",
+      "otherSource": "younginnovations",
+      "otherValue": "Aurahi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 260,
+      "field": "nameEn",
+      "sagautam5Value": "Balawa",
+      "otherSource": "younginnovations",
+      "otherValue": "Balwa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 269,
+      "field": "nameEn",
+      "sagautam5Value": "Ekdara",
+      "otherSource": "younginnovations",
+      "otherValue": "Ekdanra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 264,
+      "field": "nameEn",
+      "sagautam5Value": "Jaleshor",
+      "otherSource": "younginnovations",
+      "otherValue": "Jaleswor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 266,
+      "field": "nameEn",
+      "sagautam5Value": "Manara Shiswa",
+      "otherSource": "younginnovations",
+      "otherValue": "Manra Siswa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 271,
+      "field": "nameEn",
+      "sagautam5Value": "Pipara",
+      "otherSource": "younginnovations",
+      "otherValue": "Pipra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 188,
+      "field": "nameEn",
+      "sagautam5Value": "Barahathwa",
+      "otherSource": "younginnovations",
+      "otherValue": "Barahathawa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 198,
+      "field": "nameEn",
+      "sagautam5Value": "Bisnu",
+      "otherSource": "younginnovations",
+      "otherValue": "Bishnu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 199,
+      "field": "nameEn",
+      "sagautam5Value": "Brahampuri",
+      "otherSource": "younginnovations",
+      "otherValue": "Bramhapuri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 193,
+      "field": "nameEn",
+      "sagautam5Value": "Ishowrpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Ishworpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 171,
+      "field": "nameEn",
+      "sagautam5Value": "Dewahi Gonahi",
+      "otherSource": "younginnovations",
+      "otherValue": "Dewahhi Gonahi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 173,
+      "field": "nameEn",
+      "sagautam5Value": "Guruda",
+      "otherSource": "younginnovations",
+      "otherValue": "Garuda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 185,
+      "field": "nameEn",
+      "sagautam5Value": "Yamunamai",
+      "otherSource": "younginnovations",
+      "otherValue": "Yemunamai"
+    },
+    {
+      "entity": "localLevel",
+      "id": 162,
+      "field": "nameEn",
+      "sagautam5Value": "Adarsh Kotwal",
+      "otherSource": "younginnovations",
+      "otherValue": "Adarshkotwal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 157,
+      "field": "nameEn",
+      "sagautam5Value": "Simaraungadh",
+      "otherSource": "younginnovations",
+      "otherValue": "Simraungadh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 139,
+      "field": "nameEn",
+      "sagautam5Value": "Bahudarmai",
+      "otherSource": "younginnovations",
+      "otherValue": "Bahudaramai"
+    },
+    {
+      "entity": "localLevel",
+      "id": 148,
+      "field": "nameEn",
+      "sagautam5Value": "Pakaha Mainpur",
+      "otherSource": "younginnovations",
+      "otherValue": "Pakahamainpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 149,
+      "field": "nameEn",
+      "sagautam5Value": "Paterwa Sugauli",
+      "otherSource": "younginnovations",
+      "otherValue": "Paterwasugauli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 150,
+      "field": "nameEn",
+      "sagautam5Value": "Sakhuwa Prasauni",
+      "otherSource": "younginnovations",
+      "otherValue": "SakhuwaPrasauni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 373,
+      "field": "nameEn",
+      "sagautam5Value": "Dudhauli",
+      "otherSource": "younginnovations",
+      "otherValue": "Dudhouli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 380,
+      "field": "nameEn",
+      "sagautam5Value": "Ghyanglekh",
+      "otherSource": "younginnovations",
+      "otherValue": "Ghanglekh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 362,
+      "field": "nameEn",
+      "sagautam5Value": "Khandadevi",
+      "otherSource": "younginnovations",
+      "otherValue": "Khadadevi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 304,
+      "field": "nameEn",
+      "sagautam5Value": "Baiteshowr",
+      "otherSource": "younginnovations",
+      "otherValue": "Baiteshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 298,
+      "field": "nameEn",
+      "sagautam5Value": "Bhimeswor",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhimeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 384,
+      "field": "nameEn",
+      "sagautam5Value": "Balephi",
+      "otherSource": "younginnovations",
+      "otherValue": "Balefi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 382,
+      "field": "nameEn",
+      "sagautam5Value": "Bahrabise",
+      "otherSource": "younginnovations",
+      "otherValue": "Barhabise"
+    },
+    {
+      "entity": "localLevel",
+      "id": 381,
+      "field": "nameEn",
+      "sagautam5Value": "Chautara Sangachowkgadi",
+      "otherSource": "younginnovations",
+      "otherValue": "Chautara SangachokGadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 390,
+      "field": "nameEn",
+      "sagautam5Value": "Lisankhu",
+      "otherSource": "younginnovations",
+      "otherValue": "Lisangkhu Pakhar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 388,
+      "field": "nameEn",
+      "sagautam5Value": "Panchpokhari",
+      "otherSource": "younginnovations",
+      "otherValue": "Panchpokhari Thangpal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 385,
+      "field": "wardCount",
+      "sagautam5Value": 7,
+      "otherSource": "younginnovations",
+      "otherValue": 5
+    },
+    {
+      "entity": "localLevel",
+      "id": 392,
+      "field": "wardCount",
+      "sagautam5Value": 6,
+      "otherSource": "younginnovations",
+      "otherValue": 9
+    },
+    {
+      "entity": "localLevel",
+      "id": 327,
+      "field": "nameEn",
+      "sagautam5Value": "Bethanchok",
+      "otherSource": "younginnovations",
+      "otherValue": "Bethanchowk"
+    },
+    {
+      "entity": "localLevel",
+      "id": 325,
+      "field": "nameEn",
+      "sagautam5Value": "Chauri Deurali",
+      "otherSource": "younginnovations",
+      "otherValue": "Chaurideurali"
+    },
+    {
+      "entity": "localLevel",
+      "id": 324,
+      "field": "nameEn",
+      "sagautam5Value": "Khani Khola",
+      "otherSource": "younginnovations",
+      "otherValue": "Khanikhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 333,
+      "field": "wardCount",
+      "sagautam5Value": 14,
+      "otherSource": "younginnovations",
+      "otherValue": 6
+    },
+    {
+      "entity": "localLevel",
+      "id": 316,
+      "field": "nameEn",
+      "sagautam5Value": "Budhalikantha",
+      "otherSource": "younginnovations",
+      "otherValue": "Budhanilakantha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 308,
+      "field": "nameEn",
+      "sagautam5Value": "Gokarneshwar",
+      "otherSource": "younginnovations",
+      "otherValue": "Gokarneshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 310,
+      "field": "nameEn",
+      "sagautam5Value": "Kageshwari-Manohara",
+      "otherSource": "younginnovations",
+      "otherValue": "Kageshwori Manahora"
+    },
+    {
+      "entity": "localLevel",
+      "id": 313,
+      "field": "nameEn",
+      "sagautam5Value": "Tarakeshwar",
+      "otherSource": "younginnovations",
+      "otherValue": "Tarakeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 358,
+      "field": "nameEn",
+      "sagautam5Value": "Myagang",
+      "otherSource": "younginnovations",
+      "otherValue": "Meghang"
+    },
+    {
+      "entity": "localLevel",
+      "id": 370,
+      "field": "nameEn",
+      "sagautam5Value": "Parbatikunda",
+      "otherSource": "younginnovations",
+      "otherValue": "Parbati Kunda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 285,
+      "field": "nameEn",
+      "sagautam5Value": "Dhunibeshi",
+      "otherSource": "younginnovations",
+      "otherValue": "Dhunibesi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 289,
+      "field": "nameEn",
+      "sagautam5Value": "Galchhi",
+      "otherSource": "younginnovations",
+      "otherValue": "Galchi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 287,
+      "field": "nameEn",
+      "sagautam5Value": "Khaniyabas",
+      "otherSource": "younginnovations",
+      "otherValue": "Khaniyabash"
+    },
+    {
+      "entity": "localLevel",
+      "id": 286,
+      "field": "nameEn",
+      "sagautam5Value": "Nilkantha",
+      "otherSource": "younginnovations",
+      "otherValue": "Nilakantha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 297,
+      "field": "nameEn",
+      "sagautam5Value": "Tripurasundari",
+      "otherSource": "younginnovations",
+      "otherValue": "Tripura Sundari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 284,
+      "field": "nameEn",
+      "sagautam5Value": "Ichchhakamana",
+      "otherSource": "younginnovations",
+      "otherValue": "Ichchhyakamana"
+    },
+    {
+      "entity": "localLevel",
+      "id": 280,
+      "field": "nameEn",
+      "sagautam5Value": "Khairhani",
+      "otherSource": "younginnovations",
+      "otherValue": "Khairahani"
+    },
+    {
+      "entity": "localLevel",
+      "id": 282,
+      "field": "nameEn",
+      "sagautam5Value": "Ratnagar",
+      "otherSource": "younginnovations",
+      "otherValue": "Ratnanagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 408,
+      "field": "nameEn",
+      "sagautam5Value": "Chumnubri",
+      "otherSource": "younginnovations",
+      "otherValue": "Chum Nubri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 406,
+      "field": "nameEn",
+      "sagautam5Value": "Siranchowk",
+      "otherSource": "younginnovations",
+      "otherValue": "Siranchok"
+    },
+    {
+      "entity": "localLevel",
+      "id": 419,
+      "field": "nameEn",
+      "sagautam5Value": "Besisahar",
+      "otherSource": "younginnovations",
+      "otherValue": "Besishahar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 425,
+      "field": "nameEn",
+      "sagautam5Value": "Kwhlosothar",
+      "otherSource": "younginnovations",
+      "otherValue": "Kwholasothar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 420,
+      "field": "nameEn",
+      "sagautam5Value": "Madhya Nepal",
+      "otherSource": "younginnovations",
+      "otherValue": "MadhyaNepal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 472,
+      "field": "nameEn",
+      "sagautam5Value": "AnbuKhaireni",
+      "otherSource": "younginnovations",
+      "otherValue": "Anbukhaireni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 470,
+      "field": "wardCount",
+      "sagautam5Value": 14,
+      "otherSource": "younginnovations",
+      "otherValue": 7
+    },
+    {
+      "entity": "localLevel",
+      "id": 475,
+      "field": "nameEn",
+      "sagautam5Value": "Rishing",
+      "otherSource": "younginnovations",
+      "otherValue": "Rhishing"
+    },
+    {
+      "entity": "localLevel",
+      "id": 471,
+      "field": "nameEn",
+      "sagautam5Value": "Suklagandaki",
+      "otherSource": "younginnovations",
+      "otherValue": "Shuklagandaki"
+    },
+    {
+      "entity": "localLevel",
+      "id": 462,
+      "field": "nameEn",
+      "sagautam5Value": "Arjun Chaupari",
+      "otherSource": "younginnovations",
+      "otherValue": "Arjunchaupari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 460,
+      "field": "nameEn",
+      "sagautam5Value": "Bheerkot",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhirkot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 464,
+      "field": "nameEn",
+      "sagautam5Value": "Kaligandaki",
+      "otherSource": "younginnovations",
+      "otherValue": "Kaligandagi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 428,
+      "field": "nameEn",
+      "sagautam5Value": "Nason",
+      "otherSource": "younginnovations",
+      "otherValue": "Nashong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 431,
+      "field": "nameEn",
+      "sagautam5Value": "Gharpajhong",
+      "otherSource": "younginnovations",
+      "otherValue": "Gharapjhong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 433,
+      "field": "nameEn",
+      "sagautam5Value": "Barhagaun Muktichhetra",
+      "otherSource": "younginnovations",
+      "otherValue": "Barhagaun Muktikhsetra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 453,
+      "field": "nameEn",
+      "sagautam5Value": "Paiyun",
+      "otherSource": "younginnovations",
+      "otherValue": "Painyu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 451,
+      "field": "nameEn",
+      "sagautam5Value": "Phalewas",
+      "otherSource": "younginnovations",
+      "otherValue": "Phalebas"
+    },
+    {
+      "entity": "localLevel",
+      "id": 398,
+      "field": "nameEn",
+      "sagautam5Value": "Khathekhola",
+      "otherSource": "younginnovations",
+      "otherValue": "Kanthekhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 401,
+      "field": "nameEn",
+      "sagautam5Value": "Nishi Khola",
+      "otherSource": "younginnovations",
+      "otherValue": "Nisikhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 448,
+      "field": "nameEn",
+      "sagautam5Value": "Binayi Tribeni",
+      "otherSource": "younginnovations",
+      "otherValue": "Binayee Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 444,
+      "field": "nameEn",
+      "sagautam5Value": "Devachuli",
+      "otherSource": "younginnovations",
+      "otherValue": "Devchuli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 443,
+      "field": "nameEn",
+      "sagautam5Value": "Gaindakot",
+      "otherSource": "younginnovations",
+      "otherValue": "Gaidakot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 445,
+      "field": "nameEn",
+      "sagautam5Value": "Madhya Bindu",
+      "otherSource": "younginnovations",
+      "otherValue": "Madhyabindu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 446,
+      "field": "nameEn",
+      "sagautam5Value": "Baudikali",
+      "otherSource": "younginnovations",
+      "otherValue": "Bungdikali"
+    },
+    {
+      "entity": "localLevel",
+      "id": 520,
+      "field": "nameEn",
+      "sagautam5Value": "Chhatrakot",
+      "otherSource": "younginnovations",
+      "otherValue": "Chatrakot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 532,
+      "field": "nameEn",
+      "sagautam5Value": "Ripdikot",
+      "otherSource": "younginnovations",
+      "otherValue": "Ribdikot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 538,
+      "field": "nameEn",
+      "sagautam5Value": "Tinahu",
+      "otherSource": "younginnovations",
+      "otherValue": "Tinau"
+    },
+    {
+      "entity": "localLevel",
+      "id": 510,
+      "field": "nameEn",
+      "sagautam5Value": "Suddodhan",
+      "otherSource": "younginnovations",
+      "otherValue": "Sudhdhodhan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 500,
+      "field": "nameEn",
+      "sagautam5Value": "Tilottama",
+      "otherSource": "younginnovations",
+      "otherValue": "Tillotama"
+    },
+    {
+      "entity": "localLevel",
+      "id": 487,
+      "field": "nameEn",
+      "sagautam5Value": "Bijaynagar",
+      "otherSource": "younginnovations",
+      "otherValue": "Bijayanagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 478,
+      "field": "nameEn",
+      "sagautam5Value": "Kapilvastu",
+      "otherSource": "younginnovations",
+      "otherValue": "Kapilbastu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 486,
+      "field": "nameEn",
+      "sagautam5Value": "Suddhodan",
+      "otherSource": "younginnovations",
+      "otherValue": "Suddhodhan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 513,
+      "field": "nameEn",
+      "sagautam5Value": "Bhumikasthan",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhumekasthan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 553,
+      "field": "nameEn",
+      "sagautam5Value": "Ayirawati",
+      "otherSource": "younginnovations",
+      "otherValue": "Ayirabati"
+    },
+    {
+      "entity": "localLevel",
+      "id": 549,
+      "field": "nameEn",
+      "sagautam5Value": "Sworgadwari",
+      "otherSource": "younginnovations",
+      "otherValue": "Sworgadwary"
+    },
+    {
+      "entity": "localLevel",
+      "id": 560,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 545,
+      "field": "wardCount",
+      "sagautam5Value": 9,
+      "otherSource": "younginnovations",
+      "otherValue": 8
+    },
+    {
+      "entity": "localLevel",
+      "id": 576,
+      "field": "nameEn",
+      "sagautam5Value": "Janaki",
+      "otherSource": "younginnovations",
+      "otherValue": "Janki"
+    },
+    {
+      "entity": "localLevel",
+      "id": 573,
+      "field": "nameEn",
+      "sagautam5Value": "Rapti-Sonari",
+      "otherSource": "younginnovations",
+      "otherValue": "Rapti Sonari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 583,
+      "field": "nameEn",
+      "sagautam5Value": "Basgadhi",
+      "otherSource": "younginnovations",
+      "otherValue": "Bansagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 587,
+      "field": "nameEn",
+      "sagautam5Value": "Aathabiskot",
+      "otherSource": "younginnovations",
+      "otherValue": "Aathbiskot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 592,
+      "field": "nameEn",
+      "sagautam5Value": "Banphikot",
+      "otherSource": "younginnovations",
+      "otherValue": "Banfikot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 590,
+      "field": "nameEn",
+      "sagautam5Value": "SaniBheri",
+      "otherSource": "younginnovations",
+      "otherValue": "Sani Bheri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 591,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 595,
+      "field": "nameEn",
+      "sagautam5Value": "Chhatreshwari",
+      "otherSource": "younginnovations",
+      "otherValue": "Chhatreshwori"
+    },
+    {
+      "entity": "localLevel",
+      "id": 601,
+      "field": "nameEn",
+      "sagautam5Value": "Shaarda",
+      "otherSource": "younginnovations",
+      "otherValue": "Sharada"
+    },
+    {
+      "entity": "localLevel",
+      "id": 598,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 598,
+      "field": "wardCount",
+      "sagautam5Value": 6,
+      "otherSource": "younginnovations",
+      "otherValue": 5
+    },
+    {
+      "entity": "localLevel",
+      "id": 640,
+      "field": "nameEn",
+      "sagautam5Value": "Barahatal",
+      "otherSource": "younginnovations",
+      "otherValue": "Barahtal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 646,
+      "field": "nameEn",
+      "sagautam5Value": "Panchapuri",
+      "otherSource": "younginnovations",
+      "otherValue": "Panchpuri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 655,
+      "field": "nameEn",
+      "sagautam5Value": "Dungeshwar",
+      "otherSource": "younginnovations",
+      "otherValue": "Dungeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 665,
+      "field": "nameEn",
+      "sagautam5Value": "Shivalaya",
+      "otherSource": "younginnovations",
+      "otherValue": "Shiwalaya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 608,
+      "field": "nameEn",
+      "sagautam5Value": "Chharka Tongsong",
+      "otherSource": "younginnovations",
+      "otherValue": "Chharka Tangsong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 605,
+      "field": "nameEn",
+      "sagautam5Value": "She Phoksundo",
+      "otherSource": "younginnovations",
+      "otherValue": "Shey Phoksundo"
+    },
+    {
+      "entity": "localLevel",
+      "id": 621,
+      "field": "nameEn",
+      "sagautam5Value": "Kanaka Sundari",
+      "otherSource": "younginnovations",
+      "otherValue": "Kanakasundari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 619,
+      "field": "nameEn",
+      "sagautam5Value": "Patarasi",
+      "otherSource": "younginnovations",
+      "otherValue": "Patrasi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 629,
+      "field": "nameEn",
+      "sagautam5Value": "Narharinath",
+      "otherSource": "younginnovations",
+      "otherValue": "Naraharinath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 632,
+      "field": "nameEn",
+      "sagautam5Value": "Sanni Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Sanni Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 688,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "younginnovations",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 679,
+      "field": "nameEn",
+      "sagautam5Value": "Bitthadchir",
+      "otherSource": "younginnovations",
+      "otherValue": "Bithadchir"
+    },
+    {
+      "entity": "localLevel",
+      "id": 680,
+      "field": "nameEn",
+      "sagautam5Value": "Chhabis Pathibhera",
+      "otherSource": "younginnovations",
+      "otherValue": "Chabispathivera"
+    },
+    {
+      "entity": "localLevel",
+      "id": 675,
+      "field": "nameEn",
+      "sagautam5Value": "Jayaprithvi",
+      "otherSource": "younginnovations",
+      "otherValue": "JayaPrithivi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 677,
+      "field": "nameEn",
+      "sagautam5Value": "Kedarsyu",
+      "otherSource": "younginnovations",
+      "otherValue": "Kedarseu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 720,
+      "field": "nameEn",
+      "sagautam5Value": "Bannigadi Jayagad",
+      "otherSource": "younginnovations",
+      "otherValue": "Bannigadhi Jayagadh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 723,
+      "field": "nameEn",
+      "sagautam5Value": "Sanfebagar",
+      "otherSource": "younginnovations",
+      "otherValue": "Sanphebagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 717,
+      "field": "nameEn",
+      "sagautam5Value": "Turmakhand",
+      "otherSource": "younginnovations",
+      "otherValue": "Turmakhad"
+    },
+    {
+      "entity": "localLevel",
+      "id": 708,
+      "field": "nameEn",
+      "sagautam5Value": "Aadarsha",
+      "otherSource": "younginnovations",
+      "otherValue": "Adharsha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 706,
+      "field": "nameEn",
+      "sagautam5Value": "Dipayal Silgadhi",
+      "otherSource": "younginnovations",
+      "otherValue": "Dipayal Silgadi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 710,
+      "field": "nameEn",
+      "sagautam5Value": "K.I.Singh",
+      "otherSource": "younginnovations",
+      "otherValue": "K I Singh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 750,
+      "field": "nameEn",
+      "sagautam5Value": "Bhajni",
+      "otherSource": "younginnovations",
+      "otherValue": "Bhajani"
+    },
+    {
+      "entity": "localLevel",
+      "id": 735,
+      "field": "wardCount",
+      "sagautam5Value": 10,
+      "otherSource": "younginnovations",
+      "otherValue": 19
+    },
+    {
+      "entity": "localLevel",
+      "id": 726,
+      "field": "nameEn",
+      "sagautam5Value": "Aalitaal",
+      "otherSource": "younginnovations",
+      "otherValue": "Alital"
+    },
+    {
+      "entity": "localLevel",
+      "id": 727,
+      "field": "nameEn",
+      "sagautam5Value": "Ganyapadhura",
+      "otherSource": "younginnovations",
+      "otherValue": "Ganayapdhura"
+    },
+    {
+      "entity": "localLevel",
+      "id": 725,
+      "field": "nameEn",
+      "sagautam5Value": "Navadurga",
+      "otherSource": "younginnovations",
+      "otherValue": "Nawadurga"
+    },
+    {
+      "entity": "localLevel",
+      "id": 731,
+      "field": "nameEn",
+      "sagautam5Value": "Parshuram",
+      "otherSource": "younginnovations",
+      "otherValue": "Parashuram"
+    },
+    {
+      "entity": "localLevel",
+      "id": 696,
+      "field": "nameEn",
+      "sagautam5Value": "Dashrathchanda",
+      "otherSource": "younginnovations",
+      "otherValue": "Dasharathchanda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 701,
+      "field": "nameEn",
+      "sagautam5Value": "Dilashaini",
+      "otherSource": "younginnovations",
+      "otherValue": "Dilasaini"
+    },
+    {
+      "entity": "localLevel",
+      "id": 700,
+      "field": "nameEn",
+      "sagautam5Value": "Dogdakedar",
+      "otherSource": "younginnovations",
+      "otherValue": "Dogadakedar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 672,
+      "field": "nameEn",
+      "sagautam5Value": "Duhun",
+      "otherSource": "younginnovations",
+      "otherValue": "Dunhu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 669,
+      "field": "nameEn",
+      "sagautam5Value": "Malikarjun",
+      "otherSource": "younginnovations",
+      "otherValue": "Malikaarjun"
+    },
+    {
+      "entity": "localLevel",
+      "id": 673,
+      "field": "nameEn",
+      "sagautam5Value": "Vyans",
+      "otherSource": "younginnovations",
+      "otherValue": "Byas"
+    },
+    {
+      "entity": "localLevel",
+      "id": 223,
+      "field": "nameEn",
+      "sagautam5Value": "Janakpurdham",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Janakpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 223,
+      "field": "nameNp",
+      "sagautam5Value": "जनकपुरधाम",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जनकपुरधाम उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 390,
+      "field": "nameEn",
+      "sagautam5Value": "Lisankhu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Lisangkhu Pakhar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 390,
+      "field": "nameNp",
+      "sagautam5Value": "लिसङ्खु पाखर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लिसंखु पाखर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 388,
+      "field": "nameEn",
+      "sagautam5Value": "Panchpokhari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Panchpokhari Thangpal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 388,
+      "field": "nameNp",
+      "sagautam5Value": "पाँचपोखरी थाङपाल",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पाँचपोखरी थाड०पाल"
+    },
+    {
+      "entity": "localLevel",
+      "id": 631,
+      "field": "nameEn",
+      "sagautam5Value": "Shubha Kalika",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kalika"
+    },
+    {
+      "entity": "localLevel",
+      "id": 631,
+      "field": "nameNp",
+      "sagautam5Value": "शुभ कालीका",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शुभ कालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 117,
+      "field": "nameEn",
+      "sagautam5Value": "Aathrai Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Aathrai Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 122,
+      "field": "nameEn",
+      "sagautam5Value": "Maiwa Khola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Maiwakhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 123,
+      "field": "nameEn",
+      "sagautam5Value": "Mikwa Khola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Mikwakhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 119,
+      "field": "nameNp",
+      "sagautam5Value": "मेरिङदेन",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मेरिङ्गदेन"
+    },
+    {
+      "entity": "localLevel",
+      "id": 121,
+      "field": "nameNp",
+      "sagautam5Value": "फक्ताङलुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "फक्ताङ्लुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 115,
+      "field": "nameNp",
+      "sagautam5Value": "फुङलिङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "फुङलिङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 116,
+      "field": "nameNp",
+      "sagautam5Value": "सिरीजङ्घा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सिरीजङ्गा गाउंपालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 120,
+      "field": "nameEn",
+      "sagautam5Value": "Sidingwa",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sidingba"
+    },
+    {
+      "entity": "localLevel",
+      "id": 120,
+      "field": "nameNp",
+      "sagautam5Value": "सिदिङ्वा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सिदिङ्गवा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 79,
+      "field": "nameEn",
+      "sagautam5Value": "Phalgunanda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Falgunanda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 80,
+      "field": "nameNp",
+      "sagautam5Value": "हिलिहाङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "हिलिहाङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 81,
+      "field": "nameEn",
+      "sagautam5Value": "Phalelung",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Falelung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 81,
+      "field": "nameNp",
+      "sagautam5Value": "फालेलुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "फालेलुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 21,
+      "field": "nameEn",
+      "sagautam5Value": "Phakphokthum",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Fakphokthum"
+    },
+    {
+      "entity": "localLevel",
+      "id": 18,
+      "field": "nameEn",
+      "sagautam5Value": "Ilam",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Illam"
+    },
+    {
+      "entity": "localLevel",
+      "id": 20,
+      "field": "nameNp",
+      "sagautam5Value": "माईजोगमाई",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "माई जोगमाई"
+    },
+    {
+      "entity": "localLevel",
+      "id": 36,
+      "field": "nameEn",
+      "sagautam5Value": "Buddha Shanti",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Buddhashanti"
+    },
+    {
+      "entity": "localLevel",
+      "id": 33,
+      "field": "nameEn",
+      "sagautam5Value": "Gauradaha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gauradhaha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 28,
+      "field": "nameNp",
+      "sagautam5Value": "विर्तामोड",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिर्तामोड"
+    },
+    {
+      "entity": "localLevel",
+      "id": 41,
+      "field": "nameNp",
+      "sagautam5Value": "हल्दिवारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "हल्दीबारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 40,
+      "field": "nameEn",
+      "sagautam5Value": "Gaurigunj",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gauriganj"
+    },
+    {
+      "entity": "localLevel",
+      "id": 40,
+      "field": "nameNp",
+      "sagautam5Value": "गौरीगंज",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "गौरिगञ्ज"
+    },
+    {
+      "entity": "localLevel",
+      "id": 31,
+      "field": "nameEn",
+      "sagautam5Value": "Shivasatakshi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shivasataxi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 31,
+      "field": "nameNp",
+      "sagautam5Value": "शिवशताक्षी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शिवसताक्षी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 62,
+      "field": "nameEn",
+      "sagautam5Value": "Budi Ganga",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Budhiganga"
+    },
+    {
+      "entity": "localLevel",
+      "id": 54,
+      "field": "nameEn",
+      "sagautam5Value": "Pathari Shanischare",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Patahrishanishchare"
+    },
+    {
+      "entity": "localLevel",
+      "id": 53,
+      "field": "nameNp",
+      "sagautam5Value": "बेलवारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बेलबारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 60,
+      "field": "nameNp",
+      "sagautam5Value": "विराटनगर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिराटनगर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 67,
+      "field": "nameNp",
+      "sagautam5Value": "केरावारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "केराबारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 52,
+      "field": "nameEn",
+      "sagautam5Value": "Sundar Haraicha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sundarharaicha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 52,
+      "field": "nameNp",
+      "sagautam5Value": "सुन्दरहरैचा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सुन्दरहरैंचा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 58,
+      "field": "nameEn",
+      "sagautam5Value": "Sunawarshi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sunwarshi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 58,
+      "field": "nameNp",
+      "sagautam5Value": "सुनवर्षि",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सुनवर्षी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 56,
+      "field": "nameEn",
+      "sagautam5Value": "Urlabari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Uralabari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 56,
+      "field": "nameNp",
+      "sagautam5Value": "उर्लावारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "उर्लाबारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 103,
+      "field": "nameEn",
+      "sagautam5Value": "BarahaKshetra",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barah"
+    },
+    {
+      "entity": "localLevel",
+      "id": 108,
+      "field": "nameNp",
+      "sagautam5Value": "धरान",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "धरान उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 105,
+      "field": "nameNp",
+      "sagautam5Value": "दुहवी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "दुहबी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 104,
+      "field": "nameNp",
+      "sagautam5Value": "ईनरुवा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "इनरुवा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 107,
+      "field": "nameNp",
+      "sagautam5Value": "ईटहरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ईटहरी उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 112,
+      "field": "nameEn",
+      "sagautam5Value": "Dewangunj",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dewanganj"
+    },
+    {
+      "entity": "localLevel",
+      "id": 112,
+      "field": "nameNp",
+      "sagautam5Value": "देवानगञ्ज",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "देवानगन्ज"
+    },
+    {
+      "entity": "localLevel",
+      "id": 15,
+      "field": "nameEn",
+      "sagautam5Value": "Sahidbhumi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shahidbhumi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 129,
+      "field": "nameEn",
+      "sagautam5Value": "Menchayayem",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Menchayam"
+    },
+    {
+      "entity": "localLevel",
+      "id": 124,
+      "field": "nameNp",
+      "sagautam5Value": "म्याङलुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "म्याङ्गलुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 94,
+      "field": "nameEn",
+      "sagautam5Value": "BhotKhola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhotkhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 88,
+      "field": "nameEn",
+      "sagautam5Value": "Panchkhapan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Panchakhapan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 85,
+      "field": "nameNp",
+      "sagautam5Value": "खाँदवारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "खाँदबारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 5,
+      "field": "nameEn",
+      "sagautam5Value": "Aamchok",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Aamchowk"
+    },
+    {
+      "entity": "localLevel",
+      "id": 1,
+      "field": "nameEn",
+      "sagautam5Value": "Shadanand",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shadananda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 6,
+      "field": "nameEn",
+      "sagautam5Value": "Tyamke Maiyum",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tyamkemaiyung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 8,
+      "field": "nameNp",
+      "sagautam5Value": "पौवादुङमा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पौवा दुङ्मा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 96,
+      "field": "nameEn",
+      "sagautam5Value": "Mapya Dudhkoshi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dudhkoshi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 102,
+      "field": "nameEn",
+      "sagautam5Value": "Likhu Pike",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Likhupike"
+    },
+    {
+      "entity": "localLevel",
+      "id": 99,
+      "field": "nameEn",
+      "sagautam5Value": "Maha Kulung",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Mahakulung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 97,
+      "field": "nameEn",
+      "sagautam5Value": "Necha Salyan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nechasalyan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 95,
+      "field": "nameEn",
+      "sagautam5Value": "Solu Dudhkunda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Solududhakunda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 101,
+      "field": "nameEn",
+      "sagautam5Value": "Khumbu PasangLhamu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khumbupasanglahmu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 101,
+      "field": "nameNp",
+      "sagautam5Value": "खुम्वु पासाङल्हमु",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "खुम्बु पासाङल्हामु"
+    },
+    {
+      "entity": "localLevel",
+      "id": 70,
+      "field": "nameEn",
+      "sagautam5Value": "Khiji Demba",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khijidemba"
+    },
+    {
+      "entity": "localLevel",
+      "id": 70,
+      "field": "nameNp",
+      "sagautam5Value": "खिजिदेम्बा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "खिजीदेम्बा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 75,
+      "field": "nameNp",
+      "sagautam5Value": "मानेभञ्याङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मानेभन्ज्याङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 72,
+      "field": "nameNp",
+      "sagautam5Value": "मोलुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मोलुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 69,
+      "field": "nameNp",
+      "sagautam5Value": "सिद्दिचरण",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सिद्धिचरण"
+    },
+    {
+      "entity": "localLevel",
+      "id": 46,
+      "field": "nameEn",
+      "sagautam5Value": "Aiselukharka",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ainselukhark"
+    },
+    {
+      "entity": "localLevel",
+      "id": 45,
+      "field": "nameEn",
+      "sagautam5Value": "Diprung Chuichumma",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Diprung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 48,
+      "field": "nameEn",
+      "sagautam5Value": "Kepilasgadhi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kepilasagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 42,
+      "field": "nameEn",
+      "sagautam5Value": "Diktel Rupakot Majhuwagadhi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Rupakot Majhuwagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 47,
+      "field": "nameNp",
+      "sagautam5Value": "जन्तेढुंगा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जन्तेढुङ्गा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 49,
+      "field": "nameEn",
+      "sagautam5Value": "Barahpokhari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barahapokhari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 49,
+      "field": "nameNp",
+      "sagautam5Value": "वराहपोखरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बराहपोखरी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 133,
+      "field": "nameNp",
+      "sagautam5Value": "वेलका",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बेलका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 137,
+      "field": "nameEn",
+      "sagautam5Value": "Limchungbung",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Limchunbung"
+    },
+    {
+      "entity": "localLevel",
+      "id": 137,
+      "field": "nameNp",
+      "sagautam5Value": "लिम्चुङ्बुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लिम्चुङबुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 252,
+      "field": "nameEn",
+      "sagautam5Value": "Rajgadh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Belhi Chapena"
+    },
+    {
+      "entity": "localLevel",
+      "id": 241,
+      "field": "nameEn",
+      "sagautam5Value": "Bodebarsain",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bode Barsain"
+    },
+    {
+      "entity": "localLevel",
+      "id": 258,
+      "field": "nameEn",
+      "sagautam5Value": "Tirhut",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tirahut"
+    },
+    {
+      "entity": "localLevel",
+      "id": 251,
+      "field": "nameEn",
+      "sagautam5Value": "Balan-Bihul",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Balan Bihul"
+    },
+    {
+      "entity": "localLevel",
+      "id": 251,
+      "field": "nameNp",
+      "sagautam5Value": "बलान-बिहुल",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बलान बिहुल"
+    },
+    {
+      "entity": "localLevel",
+      "id": 243,
+      "field": "nameNp",
+      "sagautam5Value": "हनुमाननगर कङ्‌कालिनी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "हनुमाननगर कङ्कालिनी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 244,
+      "field": "nameNp",
+      "sagautam5Value": "कञ्चनरुप",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कन्चनरुप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 248,
+      "field": "nameNp",
+      "sagautam5Value": "सुरुङ्‍गा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सुरुङ्गा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 250,
+      "field": "nameEn",
+      "sagautam5Value": "Agnisaira Krishnasavaran",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Agnisair Krishna Savaran"
+    },
+    {
+      "entity": "localLevel",
+      "id": 250,
+      "field": "nameNp",
+      "sagautam5Value": "अग्निसाइर कृष्णासरवन",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "अग्निसाइर कृष्ण सवरन"
+    },
+    {
+      "entity": "localLevel",
+      "id": 214,
+      "field": "nameEn",
+      "sagautam5Value": "Bhagwanpur",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhagawanpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 218,
+      "field": "nameEn",
+      "sagautam5Value": "Lakshmipur Patari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Laxmipur Patari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 222,
+      "field": "nameEn",
+      "sagautam5Value": "Navarajpur",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nawarajpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 220,
+      "field": "nameEn",
+      "sagautam5Value": "SakhuwanankarKatti",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sakhuwanankarkatti"
+    },
+    {
+      "entity": "localLevel",
+      "id": 216,
+      "field": "nameNp",
+      "sagautam5Value": "विष्णुपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिष्णुपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 210,
+      "field": "nameNp",
+      "sagautam5Value": "मिर्चैयाँ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मिर्चेया"
+    },
+    {
+      "entity": "localLevel",
+      "id": 208,
+      "field": "nameNp",
+      "sagautam5Value": "सिरहा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सिराहा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 236,
+      "field": "nameEn",
+      "sagautam5Value": "Bateshwar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bateshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 224,
+      "field": "nameEn",
+      "sagautam5Value": "Chhireshwarnath",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chhireshwornath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 226,
+      "field": "nameEn",
+      "sagautam5Value": "Dhanushadham",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dhanusadham"
+    },
+    {
+      "entity": "localLevel",
+      "id": 235,
+      "field": "nameNp",
+      "sagautam5Value": "जनकनन्दिनी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जनक नन्दिनी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 238,
+      "field": "nameEn",
+      "sagautam5Value": "Lakshminya",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Lakshminiya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 233,
+      "field": "nameEn",
+      "sagautam5Value": "MithilaBihari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Mithila Bihari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 237,
+      "field": "nameEn",
+      "sagautam5Value": "Mukhiyapatti Musharniya",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Mukhiyapatti Musarmiya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 228,
+      "field": "nameNp",
+      "sagautam5Value": "विदेह",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिदेह"
+    },
+    {
+      "entity": "localLevel",
+      "id": 259,
+      "field": "nameEn",
+      "sagautam5Value": "Aaurahi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Aurahi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 260,
+      "field": "nameEn",
+      "sagautam5Value": "Balawa",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Balwa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 269,
+      "field": "nameEn",
+      "sagautam5Value": "Ekdara",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ekdanra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 264,
+      "field": "nameEn",
+      "sagautam5Value": "Jaleshor",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Jaleswor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 266,
+      "field": "nameEn",
+      "sagautam5Value": "Manara Shiswa",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Manra Siswa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 271,
+      "field": "nameEn",
+      "sagautam5Value": "Pipara",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Pipra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 268,
+      "field": "nameNp",
+      "sagautam5Value": "रामगोपालपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "राम गोपालपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 188,
+      "field": "nameEn",
+      "sagautam5Value": "Barahathwa",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barahathawa"
+    },
+    {
+      "entity": "localLevel",
+      "id": 198,
+      "field": "nameEn",
+      "sagautam5Value": "Bisnu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bishnu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 199,
+      "field": "nameEn",
+      "sagautam5Value": "Brahampuri",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bramhapuri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 193,
+      "field": "nameEn",
+      "sagautam5Value": "Ishowrpur",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ishworpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 197,
+      "field": "nameNp",
+      "sagautam5Value": "बसबरीया",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बसबरिया"
+    },
+    {
+      "entity": "localLevel",
+      "id": 373,
+      "field": "nameEn",
+      "sagautam5Value": "Dudhauli",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dudhouli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 378,
+      "field": "nameNp",
+      "sagautam5Value": "गोलन्जर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "गोलन्जोर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 380,
+      "field": "nameEn",
+      "sagautam5Value": "Ghyanglekh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ghanglekh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 380,
+      "field": "nameNp",
+      "sagautam5Value": "घ्याङलेख",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ध्याङलेख"
+    },
+    {
+      "entity": "localLevel",
+      "id": 362,
+      "field": "nameEn",
+      "sagautam5Value": "Khandadevi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khadadevi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 365,
+      "field": "nameEn",
+      "sagautam5Value": "LikhuTamakoshi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Likhu Tamakoshi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 298,
+      "field": "nameEn",
+      "sagautam5Value": "Bhimeswor",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhimeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 302,
+      "field": "nameNp",
+      "sagautam5Value": "विगु",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिगु"
+    },
+    {
+      "entity": "localLevel",
+      "id": 303,
+      "field": "nameNp",
+      "sagautam5Value": "गौरीशङ्कर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "गौरिशंकर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 305,
+      "field": "nameNp",
+      "sagautam5Value": "शैलुङ्ग",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शैलुड०"
+    },
+    {
+      "entity": "localLevel",
+      "id": 304,
+      "field": "nameEn",
+      "sagautam5Value": "Baiteshowr",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Baiteshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 304,
+      "field": "nameNp",
+      "sagautam5Value": "वैतेश्वर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बैतेश्वर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 384,
+      "field": "nameEn",
+      "sagautam5Value": "Balephi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Balefi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 381,
+      "field": "nameEn",
+      "sagautam5Value": "Chautara Sangachowkgadi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chautara SangachokGadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 382,
+      "field": "nameEn",
+      "sagautam5Value": "Bahrabise",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barhabise"
+    },
+    {
+      "entity": "localLevel",
+      "id": 382,
+      "field": "nameNp",
+      "sagautam5Value": "बाह्रविसे",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बाह्रबिसे"
+    },
+    {
+      "entity": "localLevel",
+      "id": 327,
+      "field": "nameEn",
+      "sagautam5Value": "Bethanchok",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bethanchowk"
+    },
+    {
+      "entity": "localLevel",
+      "id": 324,
+      "field": "nameEn",
+      "sagautam5Value": "Khani Khola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khanikhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 323,
+      "field": "nameNp",
+      "sagautam5Value": "मण्डनदेउपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मण्डन देउपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 325,
+      "field": "nameEn",
+      "sagautam5Value": "Chauri Deurali",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chaurideurali"
+    },
+    {
+      "entity": "localLevel",
+      "id": 325,
+      "field": "nameNp",
+      "sagautam5Value": "चौंरीदेउराली",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "चौरीदेउराली"
+    },
+    {
+      "entity": "localLevel",
+      "id": 335,
+      "field": "nameNp",
+      "sagautam5Value": "बागमती",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बाग्मती"
+    },
+    {
+      "entity": "localLevel",
+      "id": 316,
+      "field": "nameEn",
+      "sagautam5Value": "Budhalikantha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Budhanilakantha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 308,
+      "field": "nameEn",
+      "sagautam5Value": "Gokarneshwar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gokarneshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 313,
+      "field": "nameEn",
+      "sagautam5Value": "Tarakeshwar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tarakeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 307,
+      "field": "nameNp",
+      "sagautam5Value": "काठमाण्डौं",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "काठमाण्डौ"
+    },
+    {
+      "entity": "localLevel",
+      "id": 309,
+      "field": "nameNp",
+      "sagautam5Value": "कीर्तिपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "किर्तिपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 317,
+      "field": "nameNp",
+      "sagautam5Value": "शङ्खरापुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शंङ्खरापुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 310,
+      "field": "nameEn",
+      "sagautam5Value": "Kageshwari-Manohara",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kageshwori Manahora"
+    },
+    {
+      "entity": "localLevel",
+      "id": 310,
+      "field": "nameNp",
+      "sagautam5Value": "कागेश्वरी मनोहरा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कागेश्वरी मनहरा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 358,
+      "field": "nameEn",
+      "sagautam5Value": "Myagang",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Meghang"
+    },
+    {
+      "entity": "localLevel",
+      "id": 347,
+      "field": "nameNp",
+      "sagautam5Value": "विदुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिदुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 357,
+      "field": "nameNp",
+      "sagautam5Value": "किस्पाङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "किस्पाङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 350,
+      "field": "nameNp",
+      "sagautam5Value": "पञ्चकन्या",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पन्चकन्या"
+    },
+    {
+      "entity": "localLevel",
+      "id": 370,
+      "field": "nameEn",
+      "sagautam5Value": "Parbatikunda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Parbati Kunda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 367,
+      "field": "nameNp",
+      "sagautam5Value": "कालिका",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शुभ कालीका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 285,
+      "field": "nameEn",
+      "sagautam5Value": "Dhunibeshi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dhunibesi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 289,
+      "field": "nameEn",
+      "sagautam5Value": "Galchhi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Galchi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 287,
+      "field": "nameEn",
+      "sagautam5Value": "Khaniyabas",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khaniyabash"
+    },
+    {
+      "entity": "localLevel",
+      "id": 297,
+      "field": "nameEn",
+      "sagautam5Value": "Tripurasundari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tripura Sundari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 290,
+      "field": "nameNp",
+      "sagautam5Value": "गङ्गाजमुना",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "गंङ्गा जमुना"
+    },
+    {
+      "entity": "localLevel",
+      "id": 291,
+      "field": "nameNp",
+      "sagautam5Value": "ज्वालामूखी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ज्वालामुखी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 295,
+      "field": "nameNp",
+      "sagautam5Value": "रुवी भ्याली",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "रुबी भ्याली"
+    },
+    {
+      "entity": "localLevel",
+      "id": 286,
+      "field": "nameEn",
+      "sagautam5Value": "Nilkantha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nilakantha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 286,
+      "field": "nameNp",
+      "sagautam5Value": "निलकण्ठ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "नीलकण्ठ"
+    },
+    {
+      "entity": "localLevel",
+      "id": 344,
+      "field": "nameNp",
+      "sagautam5Value": "बाग्मति",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बाग्मती"
+    },
+    {
+      "entity": "localLevel",
+      "id": 337,
+      "field": "nameNp",
+      "sagautam5Value": "हेटौडा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "हेटौडा उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 346,
+      "field": "nameNp",
+      "sagautam5Value": "इन्द्रसरोबर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ईन्द्रसरोवर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 171,
+      "field": "nameEn",
+      "sagautam5Value": "Dewahi Gonahi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dewahhi Gonahi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 173,
+      "field": "nameEn",
+      "sagautam5Value": "Guruda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Garuda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 181,
+      "field": "nameNp",
+      "sagautam5Value": "फतुवाबिजयपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "फतुवा बिजयपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 185,
+      "field": "nameEn",
+      "sagautam5Value": "Yamunamai",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Yemunamai"
+    },
+    {
+      "entity": "localLevel",
+      "id": 162,
+      "field": "nameEn",
+      "sagautam5Value": "Adarsh Kotwal",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Adarshkotwal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 157,
+      "field": "nameEn",
+      "sagautam5Value": "Simaraungadh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Simraungadh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 153,
+      "field": "nameNp",
+      "sagautam5Value": "जीतपुर सिमरा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जीतपुर सिमरा उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 152,
+      "field": "nameNp",
+      "sagautam5Value": "कलैया",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कलैया उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 139,
+      "field": "nameEn",
+      "sagautam5Value": "Bahudarmai",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bahudaramai"
+    },
+    {
+      "entity": "localLevel",
+      "id": 146,
+      "field": "nameNp",
+      "sagautam5Value": "जिरा भवानी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जिराभवानी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 148,
+      "field": "nameEn",
+      "sagautam5Value": "Pakaha Mainpur",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Pakahamainpur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 149,
+      "field": "nameEn",
+      "sagautam5Value": "Paterwa Sugauli",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Paterwasugauli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 150,
+      "field": "nameEn",
+      "sagautam5Value": "Sakhuwa Prasauni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "SakhuwaPrasauni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 138,
+      "field": "nameNp",
+      "sagautam5Value": "बिरगंज",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिरगन्ज"
+    },
+    {
+      "entity": "localLevel",
+      "id": 151,
+      "field": "nameNp",
+      "sagautam5Value": "ठोरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ठोरी (सुवर्णपुर)"
+    },
+    {
+      "entity": "localLevel",
+      "id": 284,
+      "field": "nameEn",
+      "sagautam5Value": "Ichchhakamana",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ichchhyakamana"
+    },
+    {
+      "entity": "localLevel",
+      "id": 280,
+      "field": "nameEn",
+      "sagautam5Value": "Khairhani",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Khairahani"
+    },
+    {
+      "entity": "localLevel",
+      "id": 282,
+      "field": "nameEn",
+      "sagautam5Value": "Ratnagar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ratnanagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 281,
+      "field": "nameNp",
+      "sagautam5Value": "माडी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मादी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 410,
+      "field": "nameEn",
+      "sagautam5Value": "Bhimsen Thapa",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhimsen"
+    },
+    {
+      "entity": "localLevel",
+      "id": 406,
+      "field": "nameEn",
+      "sagautam5Value": "Siranchowk",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Siranchok"
+    },
+    {
+      "entity": "localLevel",
+      "id": 412,
+      "field": "nameNp",
+      "sagautam5Value": "आरूघाट",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "आरुघाट"
+    },
+    {
+      "entity": "localLevel",
+      "id": 408,
+      "field": "nameEn",
+      "sagautam5Value": "Chumnubri",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chum Nubri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 408,
+      "field": "nameNp",
+      "sagautam5Value": "चुमनुव्री",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "चुमनुब्री"
+    },
+    {
+      "entity": "localLevel",
+      "id": 404,
+      "field": "nameNp",
+      "sagautam5Value": "पालुङटार",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पालुङ्गटार"
+    },
+    {
+      "entity": "localLevel",
+      "id": 411,
+      "field": "nameNp",
+      "sagautam5Value": "शहिद लखन",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शहीद लखन"
+    },
+    {
+      "entity": "localLevel",
+      "id": 420,
+      "field": "nameEn",
+      "sagautam5Value": "Madhya Nepal",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "MadhyaNepal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 424,
+      "field": "nameNp",
+      "sagautam5Value": "दूधपोखरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "दुधपोखरी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 426,
+      "field": "nameNp",
+      "sagautam5Value": "मर्स्याङदी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मस्र्याङ्गदी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 421,
+      "field": "nameNp",
+      "sagautam5Value": "रारइनास",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "राईनास"
+    },
+    {
+      "entity": "localLevel",
+      "id": 419,
+      "field": "nameEn",
+      "sagautam5Value": "Besisahar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Besishahar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 419,
+      "field": "nameNp",
+      "sagautam5Value": "बेसीशहर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बेंसीशहर नगरापालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 425,
+      "field": "nameEn",
+      "sagautam5Value": "Kwhlosothar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kwholasothar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 425,
+      "field": "nameNp",
+      "sagautam5Value": "क्व्होलासोथार",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "क्ब्होलासोथार"
+    },
+    {
+      "entity": "localLevel",
+      "id": 472,
+      "field": "nameEn",
+      "sagautam5Value": "AnbuKhaireni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Anbukhaireni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 475,
+      "field": "nameEn",
+      "sagautam5Value": "Rishing",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Rhishing"
+    },
+    {
+      "entity": "localLevel",
+      "id": 471,
+      "field": "nameEn",
+      "sagautam5Value": "Suklagandaki",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shuklagandaki"
+    },
+    {
+      "entity": "localLevel",
+      "id": 474,
+      "field": "nameNp",
+      "sagautam5Value": "वन्दिपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बन्दिपुर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 470,
+      "field": "nameNp",
+      "sagautam5Value": "व्यास",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ब्यास"
+    },
+    {
+      "entity": "localLevel",
+      "id": 476,
+      "field": "nameNp",
+      "sagautam5Value": "घिरिङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "घिरिङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 462,
+      "field": "nameEn",
+      "sagautam5Value": "Arjun Chaupari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Arjunchaupari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 460,
+      "field": "nameEn",
+      "sagautam5Value": "Bheerkot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhirkot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 464,
+      "field": "nameEn",
+      "sagautam5Value": "Kaligandaki",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kaligandagi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 461,
+      "field": "nameNp",
+      "sagautam5Value": "वालिङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "वालिङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 414,
+      "field": "nameEn",
+      "sagautam5Value": "Pokhara",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Pokhara Lekhnath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 416,
+      "field": "nameNp",
+      "sagautam5Value": "माछापुच्छ्रे",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "माछापुच्छ्र्े"
+    },
+    {
+      "entity": "localLevel",
+      "id": 429,
+      "field": "nameEn",
+      "sagautam5Value": "NarpaBhumi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Narphu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 428,
+      "field": "nameEn",
+      "sagautam5Value": "Nason",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nashong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 430,
+      "field": "nameEn",
+      "sagautam5Value": "Manang Ngisyang",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Neshyang"
+    },
+    {
+      "entity": "localLevel",
+      "id": 433,
+      "field": "nameEn",
+      "sagautam5Value": "Barhagaun Muktichhetra",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barhagaun Muktikhsetra"
+    },
+    {
+      "entity": "localLevel",
+      "id": 435,
+      "field": "nameEn",
+      "sagautam5Value": "Lo-Ghekar Damodarkunda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dalome"
+    },
+    {
+      "entity": "localLevel",
+      "id": 431,
+      "field": "nameEn",
+      "sagautam5Value": "Gharpajhong",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gharapjhong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 437,
+      "field": "nameNp",
+      "sagautam5Value": "अन्नपुर्ण",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "अन्नपूर्ण"
+    },
+    {
+      "entity": "localLevel",
+      "id": 456,
+      "field": "nameNp",
+      "sagautam5Value": "विहादी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिहादी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 451,
+      "field": "nameEn",
+      "sagautam5Value": "Phalewas",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Phalebas"
+    },
+    {
+      "entity": "localLevel",
+      "id": 451,
+      "field": "nameNp",
+      "sagautam5Value": "फलेवास",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "फलेबास"
+    },
+    {
+      "entity": "localLevel",
+      "id": 453,
+      "field": "nameEn",
+      "sagautam5Value": "Paiyun",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Painyu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 453,
+      "field": "nameNp",
+      "sagautam5Value": "पैयूं",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पैयुं"
+    },
+    {
+      "entity": "localLevel",
+      "id": 398,
+      "field": "nameEn",
+      "sagautam5Value": "Khathekhola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kanthekhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 401,
+      "field": "nameEn",
+      "sagautam5Value": "Nishi Khola",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nisikhola"
+    },
+    {
+      "entity": "localLevel",
+      "id": 402,
+      "field": "nameNp",
+      "sagautam5Value": "वडिगाड",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बडिगाड"
+    },
+    {
+      "entity": "localLevel",
+      "id": 393,
+      "field": "nameNp",
+      "sagautam5Value": "बागलुङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बाग्लुङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 397,
+      "field": "nameNp",
+      "sagautam5Value": "वरेङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बरेङ"
+    },
+    {
+      "entity": "localLevel",
+      "id": 396,
+      "field": "nameNp",
+      "sagautam5Value": "जैमूनी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "जैमुनी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 520,
+      "field": "nameEn",
+      "sagautam5Value": "Chhatrakot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chatrakot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 519,
+      "field": "nameEn",
+      "sagautam5Value": "Rurukshetra",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ruru"
+    },
+    {
+      "entity": "localLevel",
+      "id": 525,
+      "field": "nameNp",
+      "sagautam5Value": "कालीगण्डकी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कालिगण्डकी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 538,
+      "field": "nameEn",
+      "sagautam5Value": "Tinahu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tinau"
+    },
+    {
+      "entity": "localLevel",
+      "id": 535,
+      "field": "nameNp",
+      "sagautam5Value": "पूर्वखोला",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पुर्वखोला"
+    },
+    {
+      "entity": "localLevel",
+      "id": 532,
+      "field": "nameEn",
+      "sagautam5Value": "Ripdikot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ribdikot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 532,
+      "field": "nameNp",
+      "sagautam5Value": "रिब्दिकोट",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "रिब्दीकोट"
+    },
+    {
+      "entity": "localLevel",
+      "id": 495,
+      "field": "nameNp",
+      "sagautam5Value": "बुटवल",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बुटवल उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 496,
+      "field": "nameNp",
+      "sagautam5Value": "देवदह",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "देबदह"
+    },
+    {
+      "entity": "localLevel",
+      "id": 497,
+      "field": "nameNp",
+      "sagautam5Value": "लुम्बिनी सांस्कृतिक",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लुम्बिनी साँस्कृतिक"
+    },
+    {
+      "entity": "localLevel",
+      "id": 500,
+      "field": "nameEn",
+      "sagautam5Value": "Tilottama",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tillotama"
+    },
+    {
+      "entity": "localLevel",
+      "id": 500,
+      "field": "nameNp",
+      "sagautam5Value": "तिलोत्तमा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "तिलोत्तमा नगरापालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 510,
+      "field": "nameEn",
+      "sagautam5Value": "Suddodhan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sudhdhodhan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 510,
+      "field": "nameNp",
+      "sagautam5Value": "शुद्धोधन",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सुद्धोधन"
+    },
+    {
+      "entity": "localLevel",
+      "id": 480,
+      "field": "nameNp",
+      "sagautam5Value": "बुद्धभुमी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बुद्धभूमी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 483,
+      "field": "nameNp",
+      "sagautam5Value": "महाराजगंज",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "महाराजगन्ज"
+    },
+    {
+      "entity": "localLevel",
+      "id": 478,
+      "field": "nameEn",
+      "sagautam5Value": "Kapilvastu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kapilbastu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 478,
+      "field": "nameNp",
+      "sagautam5Value": "कपिलवस्तु",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कपिलबस्तु"
+    },
+    {
+      "entity": "localLevel",
+      "id": 487,
+      "field": "nameEn",
+      "sagautam5Value": "Bijaynagar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bijayanagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 487,
+      "field": "nameNp",
+      "sagautam5Value": "विजयनगर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिजयनगर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 486,
+      "field": "nameEn",
+      "sagautam5Value": "Suddhodan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Suddhodhan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 486,
+      "field": "nameNp",
+      "sagautam5Value": "सुद्धोधन",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शुद्धोधन"
+    },
+    {
+      "entity": "localLevel",
+      "id": 513,
+      "field": "nameEn",
+      "sagautam5Value": "Bhumikasthan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhumekasthan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 513,
+      "field": "nameNp",
+      "sagautam5Value": "भूमिकास्थान",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "भुमिकास्थान"
+    },
+    {
+      "entity": "localLevel",
+      "id": 553,
+      "field": "nameEn",
+      "sagautam5Value": "Ayirawati",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ayirabati"
+    },
+    {
+      "entity": "localLevel",
+      "id": 556,
+      "field": "nameNp",
+      "sagautam5Value": "नौवहिनी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "नौबहिनी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 549,
+      "field": "nameEn",
+      "sagautam5Value": "Sworgadwari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sworgadwary"
+    },
+    {
+      "entity": "localLevel",
+      "id": 549,
+      "field": "nameNp",
+      "sagautam5Value": "स्वर्गद्वारी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "स्वर्गद्धारी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 567,
+      "field": "nameEn",
+      "sagautam5Value": "Pariwartan",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Duikholi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 561,
+      "field": "nameEn",
+      "sagautam5Value": "Sunil Smiriti",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sukidaha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 566,
+      "field": "nameEn",
+      "sagautam5Value": "GangaDev",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Suwarnabati"
+    },
+    {
+      "entity": "localLevel",
+      "id": 560,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 562,
+      "field": "nameNp",
+      "sagautam5Value": "लुङग्री",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लुङ्ग्री"
+    },
+    {
+      "entity": "localLevel",
+      "id": 565,
+      "field": "nameNp",
+      "sagautam5Value": "माडी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मादी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 564,
+      "field": "nameNp",
+      "sagautam5Value": "थवाङ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "थबाङ्ग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 587,
+      "field": "nameEn",
+      "sagautam5Value": "Aathabiskot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Aathbiskot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 592,
+      "field": "nameEn",
+      "sagautam5Value": "Banphikot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Banfikot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 590,
+      "field": "nameEn",
+      "sagautam5Value": "SaniBheri",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sani Bheri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 590,
+      "field": "nameNp",
+      "sagautam5Value": "सानी भेरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "सानीभेरी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 591,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 595,
+      "field": "nameEn",
+      "sagautam5Value": "Chhatreshwari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chhatreshwori"
+    },
+    {
+      "entity": "localLevel",
+      "id": 599,
+      "field": "nameEn",
+      "sagautam5Value": "Siddha Kumakh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dhorchaur"
+    },
+    {
+      "entity": "localLevel",
+      "id": 593,
+      "field": "nameEn",
+      "sagautam5Value": "Kumakh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kumakhmalika"
+    },
+    {
+      "entity": "localLevel",
+      "id": 601,
+      "field": "nameEn",
+      "sagautam5Value": "Shaarda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sharada"
+    },
+    {
+      "entity": "localLevel",
+      "id": 598,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 539,
+      "field": "nameNp",
+      "sagautam5Value": "घोराही",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "घोराही उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 540,
+      "field": "nameNp",
+      "sagautam5Value": "तुल्सीपुर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "तुल्सीपुर उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 576,
+      "field": "nameEn",
+      "sagautam5Value": "Janaki",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Janki"
+    },
+    {
+      "entity": "localLevel",
+      "id": 573,
+      "field": "nameEn",
+      "sagautam5Value": "Rapti-Sonari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Rapti Sonari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 571,
+      "field": "nameNp",
+      "sagautam5Value": "नेपालगंज",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "नेपालगञ्ज उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 583,
+      "field": "nameEn",
+      "sagautam5Value": "Basgadhi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bansagadhi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 579,
+      "field": "nameNp",
+      "sagautam5Value": "गुलरिया",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "गुलरीया"
+    },
+    {
+      "entity": "localLevel",
+      "id": 640,
+      "field": "nameEn",
+      "sagautam5Value": "Barahatal",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Barahtal"
+    },
+    {
+      "entity": "localLevel",
+      "id": 646,
+      "field": "nameEn",
+      "sagautam5Value": "Panchapuri",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Panchpuri"
+    },
+    {
+      "entity": "localLevel",
+      "id": 642,
+      "field": "nameNp",
+      "sagautam5Value": "चिङ्गाड",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "चिङ्गगाड"
+    },
+    {
+      "entity": "localLevel",
+      "id": 647,
+      "field": "nameNp",
+      "sagautam5Value": "लेकवेशी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लेकबेशी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 658,
+      "field": "nameNp",
+      "sagautam5Value": "चामुण्डा विन्द्रासैनी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "चामुण्डा बिन्द्रासैनी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 652,
+      "field": "nameNp",
+      "sagautam5Value": "महावु",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "महाबु"
+    },
+    {
+      "entity": "localLevel",
+      "id": 655,
+      "field": "nameEn",
+      "sagautam5Value": "Dungeshwar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dungeshwor"
+    },
+    {
+      "entity": "localLevel",
+      "id": 655,
+      "field": "nameNp",
+      "sagautam5Value": "डुंगेश्वर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "डुङ्गेश्वर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 665,
+      "field": "nameEn",
+      "sagautam5Value": "Shivalaya",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shiwalaya"
+    },
+    {
+      "entity": "localLevel",
+      "id": 661,
+      "field": "nameEn",
+      "sagautam5Value": "Nalgad",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tribeni Nalagad"
+    },
+    {
+      "entity": "localLevel",
+      "id": 660,
+      "field": "nameNp",
+      "sagautam5Value": "भेरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "भेरीमालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 608,
+      "field": "nameEn",
+      "sagautam5Value": "Chharka Tongsong",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chharka Tangsong"
+    },
+    {
+      "entity": "localLevel",
+      "id": 604,
+      "field": "nameNp",
+      "sagautam5Value": "काईके",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "काइके"
+    },
+    {
+      "entity": "localLevel",
+      "id": 609,
+      "field": "nameNp",
+      "sagautam5Value": "ठूली भेरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "ठुलीभेरी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 605,
+      "field": "nameEn",
+      "sagautam5Value": "She Phoksundo",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Shey Phoksundo"
+    },
+    {
+      "entity": "localLevel",
+      "id": 605,
+      "field": "nameNp",
+      "sagautam5Value": "शे फोक्सुन्डो",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "शे फोक्सुण्डो"
+    },
+    {
+      "entity": "localLevel",
+      "id": 621,
+      "field": "nameEn",
+      "sagautam5Value": "Kanaka Sundari",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kanakasundari"
+    },
+    {
+      "entity": "localLevel",
+      "id": 621,
+      "field": "nameNp",
+      "sagautam5Value": "कनकासुन्दरी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "कनका सुन्दरी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 619,
+      "field": "nameEn",
+      "sagautam5Value": "Patarasi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Patrasi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 629,
+      "field": "nameEn",
+      "sagautam5Value": "Narharinath",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Naraharinath"
+    },
+    {
+      "entity": "localLevel",
+      "id": 633,
+      "field": "nameNp",
+      "sagautam5Value": "पचालझरना",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पचाल झरना"
+    },
+    {
+      "entity": "localLevel",
+      "id": 632,
+      "field": "nameEn",
+      "sagautam5Value": "Sanni Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sanni Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 637,
+      "field": "nameNp",
+      "sagautam5Value": "मुगुम कार्मारोंग",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मुगुमकार्मारोग"
+    },
+    {
+      "entity": "localLevel",
+      "id": 691,
+      "field": "nameEn",
+      "sagautam5Value": "Khaptad Chhededaha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chhededaha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 693,
+      "field": "nameEn",
+      "sagautam5Value": "Jagannath",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Pandav Gupha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 692,
+      "field": "nameEn",
+      "sagautam5Value": "Swami Kartik Khapar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Swami Kartik"
+    },
+    {
+      "entity": "localLevel",
+      "id": 688,
+      "field": "nameEn",
+      "sagautam5Value": "Triveni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 687,
+      "field": "nameNp",
+      "sagautam5Value": "बडीमालिका",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बडिमालिका"
+    },
+    {
+      "entity": "localLevel",
+      "id": 675,
+      "field": "nameEn",
+      "sagautam5Value": "Jayaprithvi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "JayaPrithivi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 686,
+      "field": "nameEn",
+      "sagautam5Value": "Saipal",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kanda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 677,
+      "field": "nameEn",
+      "sagautam5Value": "Kedarsyu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Kedarseu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 684,
+      "field": "nameNp",
+      "sagautam5Value": "तलकोट",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "तालकोट"
+    },
+    {
+      "entity": "localLevel",
+      "id": 679,
+      "field": "nameEn",
+      "sagautam5Value": "Bitthadchir",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bithadchir"
+    },
+    {
+      "entity": "localLevel",
+      "id": 679,
+      "field": "nameNp",
+      "sagautam5Value": "वित्थडचिर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बित्थडचिर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 680,
+      "field": "nameEn",
+      "sagautam5Value": "Chhabis Pathibhera",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Chabispathivera"
+    },
+    {
+      "entity": "localLevel",
+      "id": 680,
+      "field": "nameNp",
+      "sagautam5Value": "छबिसपाथिभेरा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "छबिस पाथिभरा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 723,
+      "field": "nameEn",
+      "sagautam5Value": "Sanfebagar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Sanphebagar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 717,
+      "field": "nameEn",
+      "sagautam5Value": "Turmakhand",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Turmakhad"
+    },
+    {
+      "entity": "localLevel",
+      "id": 724,
+      "field": "nameNp",
+      "sagautam5Value": "पन्चदेवल विनायक",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पंचदेवल बिनायक"
+    },
+    {
+      "entity": "localLevel",
+      "id": 720,
+      "field": "nameEn",
+      "sagautam5Value": "Bannigadi Jayagad",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bannigadhi Jayagadh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 720,
+      "field": "nameNp",
+      "sagautam5Value": "बान्निगढी जयगढ",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बान्नीगढी जयगढ"
+    },
+    {
+      "entity": "localLevel",
+      "id": 708,
+      "field": "nameEn",
+      "sagautam5Value": "Aadarsha",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Adharsha"
+    },
+    {
+      "entity": "localLevel",
+      "id": 713,
+      "field": "nameEn",
+      "sagautam5Value": "Bogatan-Phudsil",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bogtan"
+    },
+    {
+      "entity": "localLevel",
+      "id": 706,
+      "field": "nameEn",
+      "sagautam5Value": "Dipayal Silgadhi",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dipayal Silgadi"
+    },
+    {
+      "entity": "localLevel",
+      "id": 710,
+      "field": "nameEn",
+      "sagautam5Value": "K.I.Singh",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "K I Singh"
+    },
+    {
+      "entity": "localLevel",
+      "id": 709,
+      "field": "nameNp",
+      "sagautam5Value": "पूर्वीचौकी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पुर्विचौकी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 750,
+      "field": "nameEn",
+      "sagautam5Value": "Bhajni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bhajani"
+    },
+    {
+      "entity": "localLevel",
+      "id": 753,
+      "field": "nameNp",
+      "sagautam5Value": "धनगढी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "धनगढी उप"
+    },
+    {
+      "entity": "localLevel",
+      "id": 749,
+      "field": "nameNp",
+      "sagautam5Value": "लम्कीचुहा",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "लम्कि चुहा"
+    },
+    {
+      "entity": "localLevel",
+      "id": 734,
+      "field": "nameNp",
+      "sagautam5Value": "वेदकोट",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बेदकोट"
+    },
+    {
+      "entity": "localLevel",
+      "id": 740,
+      "field": "nameNp",
+      "sagautam5Value": "बेलडाडी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बेलडाँडी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 732,
+      "field": "nameNp",
+      "sagautam5Value": "भीमदत्त",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "भिमदत्त"
+    },
+    {
+      "entity": "localLevel",
+      "id": 735,
+      "field": "nameNp",
+      "sagautam5Value": "माहाकाली",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "महाकाली"
+    },
+    {
+      "entity": "localLevel",
+      "id": 733,
+      "field": "nameNp",
+      "sagautam5Value": "पुर्नवास",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पुनर्वास"
+    },
+    {
+      "entity": "localLevel",
+      "id": 726,
+      "field": "nameEn",
+      "sagautam5Value": "Aalitaal",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Alital"
+    },
+    {
+      "entity": "localLevel",
+      "id": 727,
+      "field": "nameEn",
+      "sagautam5Value": "Ganyapadhura",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Ganayapdhura"
+    },
+    {
+      "entity": "localLevel",
+      "id": 725,
+      "field": "nameEn",
+      "sagautam5Value": "Navadurga",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Nawadurga"
+    },
+    {
+      "entity": "localLevel",
+      "id": 731,
+      "field": "nameEn",
+      "sagautam5Value": "Parshuram",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Parashuram"
+    },
+    {
+      "entity": "localLevel",
+      "id": 696,
+      "field": "nameEn",
+      "sagautam5Value": "Dashrathchanda",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dasharathchanda"
+    },
+    {
+      "entity": "localLevel",
+      "id": 701,
+      "field": "nameEn",
+      "sagautam5Value": "Dilashaini",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dilasaini"
+    },
+    {
+      "entity": "localLevel",
+      "id": 700,
+      "field": "nameEn",
+      "sagautam5Value": "Dogdakedar",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dogadakedar"
+    },
+    {
+      "entity": "localLevel",
+      "id": 703,
+      "field": "nameNp",
+      "sagautam5Value": "पञ्चेश्वर",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पन्चेश्वर"
+    },
+    {
+      "entity": "localLevel",
+      "id": 699,
+      "field": "nameNp",
+      "sagautam5Value": "पुर्चौडी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "पुचौंडी"
+    },
+    {
+      "entity": "localLevel",
+      "id": 673,
+      "field": "nameEn",
+      "sagautam5Value": "Vyans",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Byas"
+    },
+    {
+      "entity": "localLevel",
+      "id": 672,
+      "field": "nameEn",
+      "sagautam5Value": "Duhun",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Dunhu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 669,
+      "field": "nameEn",
+      "sagautam5Value": "Malikarjun",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Malikaarjun"
+    },
+    {
+      "entity": "localLevel",
+      "id": 446,
+      "field": "nameEn",
+      "sagautam5Value": "Baudikali",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Bungdikali"
+    },
+    {
+      "entity": "localLevel",
+      "id": 444,
+      "field": "nameEn",
+      "sagautam5Value": "Devachuli",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Devchuli"
+    },
+    {
+      "entity": "localLevel",
+      "id": 443,
+      "field": "nameEn",
+      "sagautam5Value": "Gaindakot",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Gaidakot"
+    },
+    {
+      "entity": "localLevel",
+      "id": 447,
+      "field": "nameNp",
+      "sagautam5Value": "बुलिङटार",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बुलिङ्गटार"
+    },
+    {
+      "entity": "localLevel",
+      "id": 445,
+      "field": "nameEn",
+      "sagautam5Value": "Madhya Bindu",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Madhyabindu"
+    },
+    {
+      "entity": "localLevel",
+      "id": 445,
+      "field": "nameNp",
+      "sagautam5Value": "मध्यविन्दु",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "मध्यबिन्दु"
+    },
+    {
+      "entity": "localLevel",
+      "id": 448,
+      "field": "nameEn",
+      "sagautam5Value": "Binayi Tribeni",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "Binayee Tribeni"
+    },
+    {
+      "entity": "localLevel",
+      "id": 448,
+      "field": "nameNp",
+      "sagautam5Value": "विनयी त्रिवेणी",
+      "otherSource": "bedbyaspokhrel",
+      "otherValue": "बिनयी त्रिवेणी"
+    }
+  ]
+}

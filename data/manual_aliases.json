@@ -1,0 +1,86 @@
+[
+  {
+    "entity": "localLevel",
+    "id": 307,
+    "field": "nameNp",
+    "alias": "काठमाडौं",
+    "reason": "common spelling without the conjunct; stored name uses काठमाण्डौं"
+  },
+  {
+    "entity": "localLevel",
+    "id": 307,
+    "field": "nameEn",
+    "alias": "Kathmandu",
+    "reason": "common English short name"
+  },
+  {
+    "entity": "localLevel",
+    "id": 331,
+    "field": "nameEn",
+    "alias": "Patan",
+    "reason": "common name of Lalitpur city"
+  },
+  {
+    "entity": "localLevel",
+    "id": 331,
+    "field": "nameNp",
+    "alias": "पाटन",
+    "reason": "common name of Lalitpur city"
+  },
+  {
+    "entity": "localLevel",
+    "id": 138,
+    "field": "nameEn",
+    "alias": "Birganj",
+    "reason": "common English spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 138,
+    "field": "nameNp",
+    "alias": "वीरगंज",
+    "reason": "standard Nepali spelling with long ी"
+  },
+  {
+    "entity": "localLevel",
+    "id": 138,
+    "field": "nameNp",
+    "alias": "वीरगञ्ज",
+    "reason": "standard Nepali spelling with long ी and conjunct"
+  },
+  {
+    "entity": "localLevel",
+    "id": 571,
+    "field": "nameEn",
+    "alias": "Nepalganj",
+    "reason": "common English spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 337,
+    "field": "nameEn",
+    "alias": "Hetaunda",
+    "reason": "common English spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 153,
+    "field": "nameEn",
+    "alias": "Jitpur Simra",
+    "reason": "common short spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 107,
+    "field": "nameNp",
+    "alias": "इटहरी",
+    "reason": "standard spelling with short इ"
+  },
+  {
+    "entity": "localLevel",
+    "id": 540,
+    "field": "nameNp",
+    "alias": "तुलसीपुर",
+    "reason": "standard spelling"
+  }
+]

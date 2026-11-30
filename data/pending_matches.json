@@ -1,0 +1,116 @@
+{
+  "pending": [
+    {
+      "source": "younginnovations",
+      "sourceName": "Narphu",
+      "sourceDistrict": "Manang",
+      "candidateId": 429,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Neshyang",
+      "sourceDistrict": "Manang",
+      "candidateId": 430,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Dudhkaushika",
+      "sourceDistrict": "Solukhumbu",
+      "candidateId": 98,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Dudhkoshi",
+      "sourceDistrict": "Solukhumbu",
+      "candidateId": 96,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Duikholi",
+      "sourceDistrict": "Rolpa",
+      "candidateId": 567,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Sukidaha",
+      "sourceDistrict": "Rolpa",
+      "candidateId": 566,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Suwarnabati",
+      "sourceDistrict": "Rolpa",
+      "candidateId": 561,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Dhorchaur",
+      "sourceDistrict": "Salyan",
+      "candidateId": 599,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Kumakhmalika",
+      "sourceDistrict": "Salyan",
+      "candidateId": 593,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Dalome",
+      "sourceDistrict": "Mustang",
+      "candidateId": 435,
+      "basis": "elimination by type and wardCount only",
+      "status": "pending-verification"
+    }
+  ],
+  "hold": [
+    {
+      "source": "younginnovations",
+      "sourceName": "Sunkoshi",
+      "sourceDistrict": "Udayapur",
+      "status": "needs-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Belhi Chapena",
+      "sourceDistrict": "Saptari",
+      "status": "needs-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Lamidanda",
+      "sourceDistrict": "Khotang",
+      "status": "needs-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Pandav Gupha",
+      "sourceDistrict": "Bajura",
+      "status": "needs-verification"
+    },
+    {
+      "source": "younginnovations",
+      "sourceName": "Kanda",
+      "sourceDistrict": "Bajhang",
+      "status": "needs-verification"
+    }
+  ]
+}

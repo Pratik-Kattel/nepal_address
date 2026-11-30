@@ -1,0 +1,457 @@
+[
+  {
+    "source": "younginnovations",
+    "sourceName": "Yangwarak",
+    "matchedId": 118,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Barah",
+    "matchedId": 103,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bhokraha",
+    "matchedId": 111,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Khalsa Chhintang Shahidbhumi",
+    "matchedId": 15,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Diprung",
+    "matchedId": 45,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Rupakot Majhuwagadhi",
+    "matchedId": 42,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Janakpur",
+    "matchedId": 223,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Likhu",
+    "matchedId": 365,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Netrawati",
+    "matchedId": 293,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bhimsen",
+    "matchedId": 410,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Pokhara Lekhnath",
+    "matchedId": 414,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Ruru",
+    "matchedId": 519,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Tribeni Nalagad",
+    "matchedId": 661,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Kalika",
+    "matchedId": 631,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Chhededaha",
+    "matchedId": 691,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Swami Kartik",
+    "matchedId": 692,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bogtan",
+    "matchedId": 713,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Falelung",
+    "matchedId": 81,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Sunwarshi",
+    "matchedId": 58,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Harinagara",
+    "matchedId": 110,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Tyamkemaiyung",
+    "matchedId": 6,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Agnisair Krishna Savaran",
+    "matchedId": 250,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Meghang",
+    "matchedId": 358,
+    "distance": 3,
+    "method": "fuzzy_ed3"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Nashong",
+    "matchedId": 428,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Barhagaun Muktikhsetra",
+    "matchedId": 433,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Bungdikali",
+    "matchedId": 446,
+    "distance": 3,
+    "method": "fuzzy_ed3"
+  },
+  {
+    "source": "younginnovations",
+    "sourceName": "Byas",
+    "matchedId": 673,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Janakpur",
+    "matchedId": 223,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Lisangkhu Pakhar",
+    "matchedId": 390,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Panchpokhari Thangpal",
+    "matchedId": 388,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Kalika",
+    "matchedId": 631,
+    "distance": null,
+    "method": "manual"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Sidingba",
+    "matchedId": 120,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Falelung",
+    "matchedId": 81,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Gauriganj",
+    "matchedId": 40,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Shivasataxi",
+    "matchedId": 31,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Sunwarshi",
+    "matchedId": 58,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Uralabari",
+    "matchedId": 56,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Dewanganj",
+    "matchedId": 112,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Khumbupasanglahmu",
+    "matchedId": 101,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Barahapokhari",
+    "matchedId": 49,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Limchunbung",
+    "matchedId": 137,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Agnisair Krishna Savaran",
+    "matchedId": 250,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Ghanglekh",
+    "matchedId": 380,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Baiteshwor",
+    "matchedId": 304,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Barhabise",
+    "matchedId": 382,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Kageshwori Manahora",
+    "matchedId": 310,
+    "distance": 3,
+    "method": "fuzzy_ed3"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Nilakantha",
+    "matchedId": 286,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Besishahar",
+    "matchedId": 419,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Kwholasothar",
+    "matchedId": 425,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Phalebas",
+    "matchedId": 451,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Painyu",
+    "matchedId": 453,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Ribdikot",
+    "matchedId": 532,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Tillotama",
+    "matchedId": 500,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Sudhdhodhan",
+    "matchedId": 510,
+    "distance": 3,
+    "method": "fuzzy_ed3"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Kapilbastu",
+    "matchedId": 478,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Bijayanagar",
+    "matchedId": 487,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Suddhodhan",
+    "matchedId": 486,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Bhumekasthan",
+    "matchedId": 513,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Sworgadwary",
+    "matchedId": 549,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Dungeshwor",
+    "matchedId": 655,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Shey Phoksundo",
+    "matchedId": 605,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Bithadchir",
+    "matchedId": 679,
+    "distance": 0,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Chabispathivera",
+    "matchedId": 680,
+    "distance": 1,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Bannigadhi Jayagadh",
+    "matchedId": 720,
+    "distance": 2,
+    "method": "fuzzy"
+  },
+  {
+    "source": "bedbyaspokhrel",
+    "sourceName": "Binayee Tribeni",
+    "matchedId": 448,
+    "distance": 0,
+    "method": "fuzzy"
+  }
+]

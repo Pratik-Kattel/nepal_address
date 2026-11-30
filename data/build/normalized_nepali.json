@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "level": "province",
+    "before": "काेशी प्रदेश",
+    "after": "कोशी प्रदेश",
+    "change": "vowel-sign fix"
+  },
+  {
+    "id": 243,
+    "level": "localLevel",
+    "before": "हनुमाननगर कङ्‌कालिनी",
+    "after": "हनुमाननगर कङ्‌कालिनी",
+    "change": "joiner kept"
+  },
+  {
+    "id": 248,
+    "level": "localLevel",
+    "before": "सुरुङ्‍गा",
+    "after": "सुरुङ्‍गा",
+    "change": "joiner kept"
+  },
+  {
+    "id": 693,
+    "level": "localLevel",
+    "before": "जगन्‍नाथ",
+    "after": "जगन्‍नाथ",
+    "change": "joiner kept"
+  }
+]

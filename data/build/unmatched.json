@@ -1,0 +1,227 @@
+[
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "11101",
+      "province": "1",
+      "district_code": "11",
+      "district": "Solukhumbu",
+      "locallevel_code": "1",
+      "locallevel_name": "Dudhkaushika",
+      "locallevel_name_nepali": "दुधकौशिका गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "9"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "11102",
+      "province": "1",
+      "district_code": "11",
+      "district": "Solukhumbu",
+      "locallevel_code": "2",
+      "locallevel_name": "Dudhkoshi",
+      "locallevel_name_nepali": "दुधकोसी गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "7"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "11308",
+      "province": "1",
+      "district_code": "13",
+      "district": "Khotang",
+      "locallevel_code": "8",
+      "locallevel_name": "Lamidanda",
+      "locallevel_name_nepali": "लामीडाँडा गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "6"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "11405",
+      "province": "1",
+      "district_code": "14",
+      "district": "Udayapur",
+      "locallevel_code": "5",
+      "locallevel_name": "Sunkoshi",
+      "locallevel_name_nepali": "सुनकोशी गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "5"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "21503",
+      "province": "2",
+      "district_code": "15",
+      "district": "Saptari",
+      "locallevel_code": "3",
+      "locallevel_name": "Belhi Chapena",
+      "locallevel_name_nepali": "बेल्ही चपेना गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "6"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "44102",
+      "province": "4",
+      "district_code": "41",
+      "district": "Manang",
+      "locallevel_code": "2",
+      "locallevel_name": "Narphu",
+      "locallevel_name_nepali": "नारफू गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "5"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "44104",
+      "province": "4",
+      "district_code": "41",
+      "district": "Manang",
+      "locallevel_code": "4",
+      "locallevel_name": "Neshyang",
+      "locallevel_name_nepali": "नेस्याङ गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "9"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "44202",
+      "province": "4",
+      "district_code": "42",
+      "district": "Mustang",
+      "locallevel_code": "2",
+      "locallevel_name": "Dalome",
+      "locallevel_name_nepali": "दालोमे गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "5"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "55301",
+      "province": "5",
+      "district_code": "53",
+      "district": "Rolpa",
+      "locallevel_code": "1",
+      "locallevel_name": "Duikholi",
+      "locallevel_name_nepali": "दुईखोली गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "6"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "55306",
+      "province": "5",
+      "district_code": "53",
+      "district": "Rolpa",
+      "locallevel_code": "6",
+      "locallevel_name": "Sukidaha",
+      "locallevel_name_nepali": "सुकिदह गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "7"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "55308",
+      "province": "5",
+      "district_code": "53",
+      "district": "Rolpa",
+      "locallevel_code": "8",
+      "locallevel_name": "Suwarnabati",
+      "locallevel_name_nepali": "सुवर्णावती गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "8"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "65505",
+      "province": "6",
+      "district_code": "55",
+      "district": "Salyan",
+      "locallevel_code": "5",
+      "locallevel_name": "Dhorchaur",
+      "locallevel_name_nepali": "ढोरचौर गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "5"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "65508",
+      "province": "6",
+      "district_code": "55",
+      "district": "Salyan",
+      "locallevel_code": "8",
+      "locallevel_name": "Kumakhmalika",
+      "locallevel_name_nepali": "कुमाखमालिका गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "7"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "76707",
+      "province": "7",
+      "district_code": "67",
+      "district": "Bajura",
+      "locallevel_code": "7",
+      "locallevel_name": "Pandav Gupha",
+      "locallevel_name_nepali": "पाण्डव गुफा गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "6"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  },
+  {
+    "source": "younginnovations",
+    "row": {
+      "locallevel_fullcode": "76806",
+      "province": "7",
+      "district_code": "68",
+      "district": "Bajhang",
+      "locallevel_code": "6",
+      "locallevel_name": "Kanda",
+      "locallevel_name_nepali": "काँडा गाउँपालिका",
+      "locallevel_type": "Gaunpalika",
+      "wards": "5"
+    },
+    "reason": "Pending/hold verification (excluded from auto-matching)"
+  }
+]
