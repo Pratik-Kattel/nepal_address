@@ -284,16 +284,18 @@ void main() {
       },
     );
 
-    test('the stored nameNp values are unchanged by this change', () {
+    test('the stored nameNp values match canonicalized/overridden values', () {
       // District 27 (Kathmandu) retains chandrabindu (\u0901) in stored nameNp
       final ktmDistrict = NepalAddress.getDistrictById(27)!;
       expect(ktmDistrict.nameNp, equals('काठमाडौँ'));
       expect(ktmDistrict.nameNp.contains('\u0901'), isTrue);
 
-      // LocalLevel 307 (Kathmandu) retains anusvara (\u0902) in stored nameNp
+      // LocalLevel 307 (Kathmandu) uses overridden official spelling काठमाडौँ
+      // and retains काठमाण्डौं as an alias
       final ktmLocalLevel = NepalAddress.getLocalLevelById(307)!;
-      expect(ktmLocalLevel.nameNp, equals('काठमाण्डौं'));
-      expect(ktmLocalLevel.nameNp.contains('\u0902'), isTrue);
+      expect(ktmLocalLevel.nameNp, equals('काठमाडौँ'));
+      expect(ktmLocalLevel.nameNp.contains('\u0901'), isTrue);
+      expect(ktmLocalLevel.aliases, contains('काठमाण्डौं'));
 
       // Stored data matches canonicalizeNepali (not search normalized)
       for (final p in NepalAddress.provinces) {
@@ -336,5 +338,41 @@ void main() {
         }
       }
     });
+
+    test(
+      'local levels sharing English name with their district share normalized Nepali name',
+      () {
+        // unverified spelling variants; see VERIFICATION.md
+        const allowList = <int>{18, 208, 550};
+        final suffixPattern = RegExp(
+          r'\s*(महानगरपालिका|उपमहानगरपालिका|नगरपालिका|गाउँपालिका)$',
+        );
+
+        String stripAndNormalize(String nameNp) {
+          final stripped = nameNp.replaceFirst(suffixPattern, '').trim();
+          return normalizeNepaliForSearch(stripped);
+        }
+
+        final mismatches = <String>[];
+        for (final ll in NepalAddress.localLevels) {
+          final district = NepalAddress.getDistrictById(ll.districtId)!;
+          if (ll.nameEn == district.nameEn) {
+            final llNorm = stripAndNormalize(ll.nameNp);
+            final distNorm = stripAndNormalize(district.nameNp);
+            if (llNorm != distNorm) {
+              final msg =
+                  'LocalLevel ${ll.id} (${ll.nameEn}) nameNp="${ll.nameNp}" '
+                  'differs from District ${district.id} nameNp="${district.nameNp}"';
+              print(msg);
+              if (!allowList.contains(ll.id)) {
+                mismatches.add(msg);
+              }
+            }
+          }
+        }
+
+        expect(mismatches, isEmpty, reason: mismatches.join('\n'));
+      },
+    );
   });
 }

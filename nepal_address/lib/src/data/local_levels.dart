@@ -177,7 +177,7 @@ const List<LocalLevel> localLevels = [
     provinceId: 1,
     type: LocalLevelType.municipality,
     wardCount: 12,
-    aliases: ['Illam'],
+    aliases: ['Illam', 'इलाम'],
   ),
   LocalLevel(
     id: 19,
@@ -2902,12 +2902,12 @@ const List<LocalLevel> localLevels = [
   LocalLevel(
     id: 307,
     nameEn: 'Kathmandu',
-    nameNp: 'काठमाण्डौं',
+    nameNp: 'काठमाडौँ',
     districtId: 27,
     provinceId: 3,
     type: LocalLevelType.metropolitanCity,
     wardCount: 32,
-    aliases: ['काठमाण्डौ', 'काठमाडौं', 'Kathmandu'],
+    aliases: ['काठमाण्डौ', 'काठमाण्डौं', 'काठमाडौं', 'Kathmandu'],
   ),
   LocalLevel(
     id: 308,
@@ -5190,6 +5190,7 @@ const List<LocalLevel> localLevels = [
     provinceId: 5,
     type: LocalLevelType.municipality,
     wardCount: 10,
+    aliases: ['प्युठान'],
   ),
   LocalLevel(
     id: 551,

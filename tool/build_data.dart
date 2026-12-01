@@ -768,15 +768,81 @@ void main() {
     cleanTruncatedAliases(l);
   }
 
+  final provMap = {for (final p in provinces) p['id'] as int: p};
+  final distMap = {for (final d in districts) d['id'] as int: d};
+  final llMap = {for (final l in localLevels) l['id'] as int: l};
+
+  // Apply field-level overrides from overrides.json (keeping old values as aliases)
+  final fieldOverrides =
+      (overridesDoc['overrides'] as List<dynamic>? ?? const []);
+  final appliedOverrides = <Map<String, dynamic>>[];
+
+  for (final rawOv in fieldOverrides) {
+    final ov = rawOv as Map<String, dynamic>;
+    final entityType = ov['entity'] as String;
+    final id = ov['id'] as int;
+    final field = ov['field'] as String;
+    final rawValue = (ov['value'] as String).trim();
+    final reason = ov['reason'] as String? ?? '';
+    final verifiedAgainst = ov['verifiedAgainst'] as String? ?? '';
+
+    Map<String, dynamic>? target;
+    if (entityType == 'province') {
+      target = provMap[id];
+    } else if (entityType == 'district') {
+      target = distMap[id];
+    } else if (entityType == 'localLevel') {
+      target = llMap[id];
+    } else {
+      stderr.writeln('Error: Unknown entity "$entityType" in overrides.json');
+      exit(1);
+    }
+
+    if (target == null) {
+      stderr.writeln(
+        'Error: $entityType with id $id does not exist in overrides.json',
+      );
+      exit(1);
+    }
+
+    final oldValue = (target[field] as String?) ?? '';
+    final newValue = (field == 'nameNp' || hasDevanagari(rawValue))
+        ? canonicalizeNepali(rawValue)
+        : rawValue;
+
+    target[field] = newValue;
+
+    if (oldValue.isNotEmpty && oldValue != newValue) {
+      final oldAlias = (field == 'nameNp' || hasDevanagari(oldValue))
+          ? canonicalizeNepali(oldValue)
+          : oldValue;
+      final currentAliases = (target['aliases'] as List<dynamic>)
+          .cast<String>()
+          .toList();
+      final lower = oldAlias.toLowerCase();
+      if (!currentAliases.any((a) => a.toLowerCase() == lower)) {
+        currentAliases.add(oldAlias);
+        target['aliases'] = currentAliases;
+      }
+    }
+
+    appliedOverrides.add({
+      'entity': entityType,
+      'id': id,
+      'name': target['nameEn'] ?? '',
+      'field': field,
+      'oldValue': oldValue,
+      'newValue': newValue,
+      'reason': reason,
+      'verifiedAgainst': verifiedAgainst,
+    });
+  }
+
   // Apply manual aliases (after all other alias steps)
   final manualAliasesFile = File('${dataDir.path}/manual_aliases.json');
   final manualAliases = manualAliasesFile.existsSync()
       ? _readJsonList(manualAliasesFile.path)
       : <Map<String, dynamic>>[];
-
-  final provMap = {for (final p in provinces) p['id'] as int: p};
-  final distMap = {for (final d in districts) d['id'] as int: d};
-  final llMap = {for (final l in localLevels) l['id'] as int: l};
 
   final appliedManualAliases = <Map<String, dynamic>>[];
 
@@ -786,6 +852,7 @@ void main() {
     final field = entry['field'] as String;
     final rawAlias = (entry['alias'] as String).trim();
     final reason = entry['reason'] as String? ?? '';
+    final status = entry['status'] as String?;
 
     Map<String, dynamic>? target;
     if (entityType == 'province') {
@@ -829,7 +896,9 @@ void main() {
       'entity': entityType,
       'id': id,
       'field': field,
+      'storedName': target[field] ?? '',
       'alias': processedAlias,
+      if (status != null) 'status': status,
       'reason': reason,
     });
   }
@@ -850,8 +919,14 @@ void main() {
     'discrepancies': discrepancies,
   });
   _writeJson('${buildDir.path}/fuzzy_matches.json', fuzzyMatches);
+  _writeJson('${buildDir.path}/applied_overrides.json', appliedOverrides);
   _writeJson('${buildDir.path}/verification.json', verificationDoc);
-  _generateVerificationMarkdown(rootDir, verificationDoc);
+  _generateVerificationMarkdown(
+    rootDir,
+    verificationDoc,
+    appliedOverrides,
+    appliedManualAliases,
+  );
   _writeJson('${buildDir.path}/unmatched.json', unmatched);
 
   // Alias counts per level
@@ -1531,6 +1606,8 @@ void _writeJson(String path, Object data) {
 void _generateVerificationMarkdown(
   Directory rootDir,
   Map<String, dynamic> verificationDoc,
+  List<Map<String, dynamic>> appliedOverrides,
+  List<Map<String, dynamic>> appliedManualAliases,
 ) {
   final buffer = StringBuffer();
   buffer.writeln('# Dataset Verification & Cross-Referencing Report');
@@ -1543,6 +1620,45 @@ void _generateVerificationMarkdown(
     '- `younginnovations/nepal-locallevel-map` (secondary source)',
   );
   buffer.writeln('- `bedbyaspokhrel/nepal-geo-data` (tertiary source)');
+  buffer.writeln();
+
+  // 0. Corrections applied
+  buffer.writeln('## Corrections applied (${appliedOverrides.length})');
+  buffer.writeln();
+  buffer.writeln(
+    'Verified field-level corrections applied via `data/overrides.json` (previous values are retained as search aliases):',
+  );
+  buffer.writeln();
+  buffer.writeln(
+    '| ID | Name | Field | Old Value | New Value | Reason | Verified Against |',
+  );
+  buffer.writeln('| :---: | :--- | :--- | :---: | :---: | :--- | :--- |');
+  for (final o in appliedOverrides) {
+    buffer.writeln(
+      '| ${o['id']} | ${o['name']} | `${o['field']}` | ${o['oldValue']} | ${o['newValue']} | ${o['reason']} | ${o['verifiedAgainst']} |',
+    );
+  }
+  buffer.writeln();
+
+  // 1. Known spelling differences (unverified)
+  final unverifiedSpellings = appliedManualAliases
+      .where((a) => a['status'] == 'unverified-spelling')
+      .toList();
+  buffer.writeln(
+    '## Known spelling differences (unverified) (${unverifiedSpellings.length})',
+  );
+  buffer.writeln();
+  buffer.writeln(
+    'Spelling variants between district and local level names in the upstream sources; stored names are unchanged and the alternate forms are added as search aliases:',
+  );
+  buffer.writeln();
+  buffer.writeln('| Entity | ID | Stored Name | Alias |');
+  buffer.writeln('| :--- | :---: | :---: | :---: |');
+  for (final s in unverifiedSpellings) {
+    buffer.writeln(
+      '| ${s['entity']} | ${s['id']} | ${s['storedName']} | ${s['alias']} |',
+    );
+  }
   buffer.writeln();
 
   // 1. Unverified Conflicts

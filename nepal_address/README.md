@@ -21,7 +21,7 @@ Add `nepal_address` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  nepal_address: ^0.1.0
+  nepal_address: ^0.1.2
 ```
 
 Then import the package in your Dart code:
@@ -125,8 +125,8 @@ final address = SelectedAddress.fromEntities(
 
 // Formatting helpers
 print(address.en);        // "Ward 1, Kathmandu, Kathmandu, Bagmati Province"
-print(address.np);        // "वडा नं. १, काठमाण्डौं, काठमाडौँ, बाग्मती प्रदेश"
-print(address.bilingual); // "Ward 1 (वडा नं. १), Kathmandu (काठमाण्डौं), Kathmandu (काठमाडौँ), Bagmati Province (बाग्मती प्रदेश)"
+print(address.np);        // "वडा नं. १, काठमाडौँ, काठमाडौँ, बाग्मती प्रदेश"
+print(address.bilingual); // "Ward 1 (वडा नं. १), Kathmandu (काठमाडौँ), Kathmandu (काठमाडौँ), Bagmati Province (बाग्मती प्रदेश)"
 
 // Custom formatting
 final custom = address.formatted(
@@ -171,7 +171,7 @@ See [VERIFICATION.md](VERIFICATION.md) for detailed conflict listings, pending m
 
 - **Not Official**: This package is not an official government dataset, nor is it endorsed by the Government of Nepal or the Ministry of Federal Affairs and General Administration (MoFAGA).
 - **No Geographic Polygons**: Spatial boundaries, GeoJSON polygons, and GPS centroid coordinates are deliberately excluded to maintain a lightweight, zero-dependency pure Dart library.
-- **Source Dataset Discrepancies**: Names come from source datasets, so the same city can be spelled differently at different administrative levels (for example, Kathmandu district is spelled `काठमाडौँ` while the local level is spelled `काठमाण्डौं` in Nepali).
+- **Source Dataset Discrepancies**: Names generally reflect the upstream source datasets unless an explicit verified override is applied in `data/overrides.json` (documented in [VERIFICATION.md](VERIFICATION.md)).
 - **Unverified Conflicts**: Upstream source conflicts that could not be reconciled definitively are cataloged in `DataInfo.verification.unverifiedConflicts` and detailed in [VERIFICATION.md](VERIFICATION.md).
 
 ---

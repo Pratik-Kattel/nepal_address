@@ -3,6 +3,7 @@
     "entity": "localLevel",
     "id": 307,
     "field": "nameNp",
+    "storedName": "काठमाडौँ",
     "alias": "काठमाडौं",
     "reason": "common spelling without the conjunct; stored name uses काठमाण्डौं"
   },
@@ -10,6 +11,7 @@
     "entity": "localLevel",
     "id": 307,
     "field": "nameEn",
+    "storedName": "Kathmandu",
     "alias": "Kathmandu",
     "reason": "common English short name"
   },
@@ -17,6 +19,7 @@
     "entity": "localLevel",
     "id": 331,
     "field": "nameEn",
+    "storedName": "Lalitpur",
     "alias": "Patan",
     "reason": "common name of Lalitpur city"
   },
@@ -24,6 +27,7 @@
     "entity": "localLevel",
     "id": 331,
     "field": "nameNp",
+    "storedName": "ललितपुर",
     "alias": "पाटन",
     "reason": "common name of Lalitpur city"
   },
@@ -31,6 +35,7 @@
     "entity": "localLevel",
     "id": 138,
     "field": "nameEn",
+    "storedName": "Birgunj",
     "alias": "Birganj",
     "reason": "common English spelling"
   },
@@ -38,6 +43,7 @@
     "entity": "localLevel",
     "id": 138,
     "field": "nameNp",
+    "storedName": "बिरगंज",
     "alias": "वीरगंज",
     "reason": "standard Nepali spelling with long ी"
   },
@@ -45,6 +51,7 @@
     "entity": "localLevel",
     "id": 138,
     "field": "nameNp",
+    "storedName": "बिरगंज",
     "alias": "वीरगञ्ज",
     "reason": "standard Nepali spelling with long ी and conjunct"
   },
@@ -52,6 +59,7 @@
     "entity": "localLevel",
     "id": 571,
     "field": "nameEn",
+    "storedName": "Nepalgunj",
     "alias": "Nepalganj",
     "reason": "common English spelling"
   },
@@ -59,6 +67,7 @@
     "entity": "localLevel",
     "id": 337,
     "field": "nameEn",
+    "storedName": "Hetauda",
     "alias": "Hetaunda",
     "reason": "common English spelling"
   },
@@ -66,6 +75,7 @@
     "entity": "localLevel",
     "id": 153,
     "field": "nameEn",
+    "storedName": "Jitpur Simara",
     "alias": "Jitpur Simra",
     "reason": "common short spelling"
   },
@@ -73,6 +83,7 @@
     "entity": "localLevel",
     "id": 107,
     "field": "nameNp",
+    "storedName": "ईटहरी",
     "alias": "इटहरी",
     "reason": "standard spelling with short इ"
   },
@@ -80,7 +91,62 @@
     "entity": "localLevel",
     "id": 540,
     "field": "nameNp",
+    "storedName": "तुल्सीपुर",
     "alias": "तुलसीपुर",
     "reason": "standard spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 18,
+    "field": "nameNp",
+    "storedName": "ईलाम",
+    "alias": "इलाम",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "localLevel",
+    "id": 208,
+    "field": "nameNp",
+    "storedName": "सिरहा",
+    "alias": "सिराहा",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "localLevel",
+    "id": 550,
+    "field": "nameNp",
+    "storedName": "प्यूठान",
+    "alias": "प्युठान",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 3,
+    "field": "nameNp",
+    "storedName": "इलाम",
+    "alias": "ईलाम",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 19,
+    "field": "nameNp",
+    "storedName": "सिराहा",
+    "alias": "सिरहा",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 54,
+    "field": "nameNp",
+    "storedName": "प्युठान",
+    "alias": "प्यूठान",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
   }
 ]

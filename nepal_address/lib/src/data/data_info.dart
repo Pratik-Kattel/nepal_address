@@ -34,7 +34,7 @@ const DataInfo dataInfo = DataInfo(
   ],
   releaseDate: '2026-11-30',
   lastReviewed: '2026-11-30',
-  generatedAt: '2026-11-30T09:50:45.635868Z',
+  generatedAt: '2026-12-01T03:51:56.263235Z',
   verification: VerificationCounts(
     totalLocalLevels: 753,
     unverifiedConflicts: 12,

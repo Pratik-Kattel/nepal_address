@@ -82,5 +82,53 @@
     "field": "nameNp",
     "alias": "तुलसीपुर",
     "reason": "standard spelling"
+  },
+  {
+    "entity": "localLevel",
+    "id": 18,
+    "field": "nameNp",
+    "alias": "इलाम",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "localLevel",
+    "id": 208,
+    "field": "nameNp",
+    "alias": "सिराहा",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "localLevel",
+    "id": 550,
+    "field": "nameNp",
+    "alias": "प्युठान",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 3,
+    "field": "nameNp",
+    "alias": "ईलाम",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 19,
+    "field": "nameNp",
+    "alias": "सिरहा",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
+  },
+  {
+    "entity": "district",
+    "id": 54,
+    "field": "nameNp",
+    "alias": "प्यूठान",
+    "status": "unverified-spelling",
+    "reason": "Spelling variant between district and city names in the sources; official form not verified"
   }
 ]

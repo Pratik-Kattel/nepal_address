@@ -1,3 +1,8 @@
+## 0.1.2
+
+- Fixed inconsistent Nepali spelling of Kathmandu (the local level now matches the district).
+- Added spelling aliases for Ilam, Siraha and Pyuthan; the differences are listed in VERIFICATION.md.
+
 ## 0.1.1
 
 - Clearer example.

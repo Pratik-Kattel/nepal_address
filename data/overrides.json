@@ -14,5 +14,15 @@
     { "id": 5, "aliases": ["Province No. 5", "Province 5"] },
     { "id": 6, "aliases": ["Province No. 6", "Province 6"] },
     { "id": 7, "aliases": ["Province No. 7", "Province 7"] }
+  ],
+  "overrides": [
+    {
+      "entity": "localLevel",
+      "id": 307,
+      "field": "nameNp",
+      "value": "काठमाडौँ",
+      "reason": "Local level spelled differently from its district (27); aligned with the official spelling",
+      "verifiedAgainst": "Nepali and English Wikipedia articles on Kathmandu (काठमाडौँ); matches district 27 spelling. Official municipality portal not independently checked."
+    }
   ]
 }

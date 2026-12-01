@@ -229,7 +229,7 @@ See [VERIFICATION.md](VERIFICATION.md) for detailed conflict listings, pending m
 
 - **Not Official**: Not an official government dataset.
 - **No Geometry**: Does not include map coordinates, boundaries, or GeoJSON geometry.
-- **Source Dataset Discrepancies**: Names come from source datasets, so the same city can be spelled differently at different administrative levels (for example, Kathmandu district is spelled `काठमाडौँ` while the local level is spelled `काठमाण्डौं` in Nepali).
+- **Source Dataset Discrepancies**: Names generally reflect the upstream source datasets unless an explicit verified override is applied in `data/overrides.json` (documented in [VERIFICATION.md](VERIFICATION.md)).
 - **Unverified Conflicts**: Discrepancies between upstream datasets are recorded in `DataInfo.verification.unverifiedConflicts` and detailed in [VERIFICATION.md](VERIFICATION.md).
 
 ---

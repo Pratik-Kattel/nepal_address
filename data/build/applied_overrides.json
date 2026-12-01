@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "localLevel",
+    "id": 307,
+    "name": "Kathmandu",
+    "field": "nameNp",
+    "oldValue": "काठमाण्डौं",
+    "newValue": "काठमाडौँ",
+    "reason": "Local level spelled differently from its district (27); aligned with the official spelling",
+    "verifiedAgainst": "Nepali and English Wikipedia articles on Kathmandu (काठमाडौँ); matches district 27 spelling. Official municipality portal not independently checked."
+  }
+]

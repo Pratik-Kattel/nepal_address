@@ -5,6 +5,27 @@ This document catalogs cross-source discrepancies and verification status among 
 - `younginnovations/nepal-locallevel-map` (secondary source)
 - `bedbyaspokhrel/nepal-geo-data` (tertiary source)
 
+## Corrections applied (1)
+
+Verified field-level corrections applied via `data/overrides.json` (previous values are retained as search aliases):
+
+| ID | Name | Field | Old Value | New Value | Reason | Verified Against |
+| :---: | :--- | :--- | :---: | :---: | :--- | :--- |
+| 307 | Kathmandu | `nameNp` | काठमाण्डौं | काठमाडौँ | Local level spelled differently from its district (27); aligned with the official spelling | Nepali and English Wikipedia articles on Kathmandu (काठमाडौँ); matches district 27 spelling. Official municipality portal not independently checked. |
+
+## Known spelling differences (unverified) (6)
+
+Spelling variants between district and local level names in the upstream sources; stored names are unchanged and the alternate forms are added as search aliases:
+
+| Entity | ID | Stored Name | Alias |
+| :--- | :---: | :---: | :---: |
+| localLevel | 18 | ईलाम | इलाम |
+| localLevel | 208 | सिरहा | सिराहा |
+| localLevel | 550 | प्यूठान | प्युठान |
+| district | 3 | इलाम | ईलाम |
+| district | 19 | सिराहा | सिरहा |
+| district | 54 | प्युठान | प्यूठान |
+
 ## Unverified Conflicts (12)
 
 The following records exhibit conflicts between sources that could not be reconciled automatically and are marked as unverified:

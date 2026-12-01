@@ -18,7 +18,9 @@
     "nameEn": "Ilam",
     "nameNp": "इलाम",
     "provinceId": 1,
-    "aliases": []
+    "aliases": [
+      "ईलाम"
+    ]
   },
   {
     "id": 4,
@@ -134,7 +136,9 @@
     "nameEn": "Siraha",
     "nameNp": "सिराहा",
     "provinceId": 2,
-    "aliases": []
+    "aliases": [
+      "सिरहा"
+    ]
   },
   {
     "id": 20,
@@ -400,7 +404,9 @@
     "nameEn": "Pyuthan",
     "nameNp": "प्युठान",
     "provinceId": 5,
-    "aliases": []
+    "aliases": [
+      "प्यूठान"
+    ]
   },
   {
     "id": 55,

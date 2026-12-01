@@ -8,7 +8,13 @@ import '../models/district.dart';
 const List<District> districts = [
   District(id: 1, nameEn: 'Bhojpur', nameNp: 'भोजपुर', provinceId: 1),
   District(id: 2, nameEn: 'Dhankuta', nameNp: 'धनकुटा', provinceId: 1),
-  District(id: 3, nameEn: 'Ilam', nameNp: 'इलाम', provinceId: 1),
+  District(
+    id: 3,
+    nameEn: 'Ilam',
+    nameNp: 'इलाम',
+    provinceId: 1,
+    aliases: ['ईलाम'],
+  ),
   District(id: 4, nameEn: 'Jhapa', nameNp: 'झापा', provinceId: 1),
   District(id: 5, nameEn: 'Khotang', nameNp: 'खोटाँग', provinceId: 1),
   District(id: 6, nameEn: 'Morang', nameNp: 'मोरंग', provinceId: 1),
@@ -36,7 +42,13 @@ const List<District> districts = [
   District(id: 16, nameEn: 'Bara', nameNp: 'बारा', provinceId: 2),
   District(id: 17, nameEn: 'Rautahat', nameNp: 'रौतहट', provinceId: 2),
   District(id: 18, nameEn: 'Sarlahi', nameNp: 'सर्लाही', provinceId: 2),
-  District(id: 19, nameEn: 'Siraha', nameNp: 'सिराहा', provinceId: 2),
+  District(
+    id: 19,
+    nameEn: 'Siraha',
+    nameNp: 'सिराहा',
+    provinceId: 2,
+    aliases: ['सिरहा'],
+  ),
   District(
     id: 20,
     nameEn: 'Dhanusha',
@@ -136,7 +148,13 @@ const List<District> districts = [
   District(id: 51, nameEn: 'Gulmi', nameNp: 'गुल्मी', provinceId: 5),
   District(id: 52, nameEn: 'Palpa', nameNp: 'पाल्पा', provinceId: 5),
   District(id: 53, nameEn: 'Dang', nameNp: 'दाङ', provinceId: 5),
-  District(id: 54, nameEn: 'Pyuthan', nameNp: 'प्युठान', provinceId: 5),
+  District(
+    id: 54,
+    nameEn: 'Pyuthan',
+    nameNp: 'प्युठान',
+    provinceId: 5,
+    aliases: ['प्यूठान'],
+  ),
   District(id: 55, nameEn: 'Rolpa', nameNp: 'रोल्पा', provinceId: 5),
   District(
     id: 56,

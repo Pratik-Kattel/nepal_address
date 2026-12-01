@@ -50,7 +50,7 @@ Or add them to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  nepal_address: ^0.1.0
+  nepal_address: ^0.1.2
   nepal_address_flutter: ^0.1.0
 ```
 

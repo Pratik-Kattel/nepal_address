@@ -56,7 +56,7 @@ void main() {
   final npResults = NepalAddress.search('काठमाडौँ', limit: 3);
   final npPaths = npResults.take(3).map((r) => r.fullPathNp).join(' | ');
   print('Nepali search: $npPaths');
-  // Sample: Nepali search: काठमाडौँ, बाग्मती प्रदेश | काठमाण्डौं, काठमाडौँ, बाग्मती प्रदेश
+  // Sample: Nepali search: काठमाडौँ, बाग्मती प्रदेश | काठमाडौँ, काठमाडौँ, बाग्मती प्रदेश
 
   final romResults = NepalAddress.search('Katmandu', limit: 3);
   final romPaths = romResults.take(3).map((r) => r.fullPathEn).join(' | ');

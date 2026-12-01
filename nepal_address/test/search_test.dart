@@ -150,42 +150,30 @@ void main() {
     );
 
     test(
-      'searching "काठमाडौं" and "काठमाडौँ" returns local level 307 with matchType exact and score > 0.9, Kathmandu is exact match, and stored nameNp of 307 is unchanged',
+      'searching "काठमाण्डौं", "काठमाडौं" and "काठमाडौँ" returns local level 307 with matchType exact, and stored nameNp of 307 is काठमाडौँ',
       () {
-        // Stored nameNp of 307 is unchanged
         final ll307 = NepalAddress.getLocalLevelById(307);
         expect(ll307, isNotNull);
-        expect(ll307!.nameNp, equals('काठमाण्डौं'));
+        expect(ll307!.nameNp, equals('काठमाडौँ'));
         expect(ll307.nameEn, equals('Kathmandu'));
         expect(ll307.type, equals(LocalLevelType.metropolitanCity));
+        expect(ll307.aliases, contains('काठमाण्डौं'));
         expect(ll307.aliases, contains('काठमाडौं'));
         expect(ll307.aliases, contains('Kathmandu'));
 
-        // Searching "काठमाडौं" returns local level 307 with matchType exact and score > 0.9
-        final resAnusvara = NepalAddress.search('काठमाडौं');
-        final match307Anusvara = resAnusvara
-            .where(
-              (r) =>
-                  r.level == SearchLevel.localLevel &&
-                  r.asLocalLevel?.id == 307,
-            )
-            .firstOrNull;
-        expect(match307Anusvara, isNotNull);
-        expect(match307Anusvara!.matchType, equals(MatchType.exact));
-        expect(match307Anusvara.score, greaterThan(0.9));
-
-        // Searching "काठमाडौँ" returns local level 307 with matchType exact and score > 0.9
-        final resChandrabindu = NepalAddress.search('काठमाडौँ');
-        final match307Chandrabindu = resChandrabindu
-            .where(
-              (r) =>
-                  r.level == SearchLevel.localLevel &&
-                  r.asLocalLevel?.id == 307,
-            )
-            .firstOrNull;
-        expect(match307Chandrabindu, isNotNull);
-        expect(match307Chandrabindu!.matchType, equals(MatchType.exact));
-        expect(match307Chandrabindu.score, greaterThan(0.9));
+        for (final query in ['काठमाण्डौं', 'काठमाडौं', 'काठमाडौँ']) {
+          final results = NepalAddress.search(query);
+          final match307 = results
+              .where(
+                (r) =>
+                    r.level == SearchLevel.localLevel &&
+                    r.asLocalLevel?.id == 307,
+              )
+              .firstOrNull;
+          expect(match307, isNotNull, reason: 'Query "$query" should find 307');
+          expect(match307!.matchType, equals(MatchType.exact));
+          expect(match307.score, greaterThan(0.9));
+        }
 
         // Searching "Kathmandu" returns it as an exact match too
         final resEn = NepalAddress.search('Kathmandu');
@@ -346,7 +334,7 @@ void main() {
 
     test('stored names of manual alias local levels are unchanged', () {
       const expectedStored = [
-        {'id': 307, 'nameEn': 'Kathmandu', 'nameNp': 'काठमाण्डौं'},
+        {'id': 307, 'nameEn': 'Kathmandu', 'nameNp': 'काठमाडौँ'},
         {'id': 331, 'nameEn': 'Lalitpur', 'nameNp': 'ललितपुर'},
         {'id': 138, 'nameEn': 'Birgunj', 'nameNp': 'बिरगंज'},
         {'id': 571, 'nameEn': 'Nepalgunj', 'nameNp': 'नेपालगंज'},
@@ -372,6 +360,56 @@ void main() {
         );
       }
     });
+
+    test(
+      'unverified spelling aliases return their entities with matchType exact, and Ilam queries match both district and local level',
+      () {
+        final aliasChecks = <({SearchLevel level, int id, String query})>[
+          (level: SearchLevel.localLevel, id: 18, query: 'इलाम'),
+          (level: SearchLevel.localLevel, id: 208, query: 'सिराहा'),
+          (level: SearchLevel.localLevel, id: 550, query: 'प्युठान'),
+          (level: SearchLevel.district, id: 3, query: 'ईलाम'),
+          (level: SearchLevel.district, id: 19, query: 'सिरहा'),
+          (level: SearchLevel.district, id: 54, query: 'प्यूठान'),
+        ];
+
+        for (final c in aliasChecks) {
+          final results = NepalAddress.search(c.query);
+          final match = results.where((r) {
+            if (r.level != c.level) return false;
+            return c.level == SearchLevel.district
+                ? r.asDistrict?.id == c.id
+                : r.asLocalLevel?.id == c.id;
+          }).firstOrNull;
+          expect(
+            match,
+            isNotNull,
+            reason: 'Query "${c.query}" should find ${c.level.name} ${c.id}',
+          );
+          expect(match!.matchType, equals(MatchType.exact));
+        }
+
+        for (final ilamQuery in ['इलाम', 'ईलाम']) {
+          final results = NepalAddress.search(ilamQuery);
+          final distMatch = results
+              .where(
+                (r) => r.level == SearchLevel.district && r.asDistrict?.id == 3,
+              )
+              .firstOrNull;
+          final llMatch = results
+              .where(
+                (r) =>
+                    r.level == SearchLevel.localLevel &&
+                    r.asLocalLevel?.id == 18,
+              )
+              .firstOrNull;
+          expect(distMatch, isNotNull);
+          expect(distMatch!.matchType, equals(MatchType.exact));
+          expect(llMatch, isNotNull);
+          expect(llMatch!.matchType, equals(MatchType.exact));
+        }
+      },
+    );
 
     test(
       'searching "उप" does not return sub-metropolitan cities as exact or prefix matches, and original nameNp values are unchanged',
