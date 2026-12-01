@@ -1,3 +1,7 @@
+## 0.1.2
+
+- Requires nepal_address ^0.1.2 (Kathmandu spelling fix and new spelling aliases).
+
 ## 0.1.1
 
 - Clearer example.

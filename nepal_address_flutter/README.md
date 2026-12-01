@@ -23,7 +23,7 @@ Add `nepal_address_flutter` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  nepal_address_flutter: ^0.1.0
+  nepal_address_flutter: ^0.1.2
 ```
 
 Import the package in your Flutter widget files:
